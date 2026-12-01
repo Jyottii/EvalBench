@@ -1,0 +1,69 @@
+question_id,category,difficulty,question,reference_answer,accepted_answers,required_concepts,question_type,source,split,question_sha256,model_answer,human_review_label,error_type,review_notes,accepted_match,concept_coverage,predicted_correct
+EB2-003,General Knowledge,medium,Who wrote Romeo and Juliet?,William Shakespeare,"[""William Shakespeare""]","[""Shakespeare""]",legacy_question,V1_original,validation,0f10f75aae06f032a0d3f4e3e404cf8a92d3308d65643a56176ed8e2399e7091,Romeo and Juliet was written by William Shakespeare.,Correct,None,Correctly identifies Shakespeare,1,1.0,1
+EB2-021,General Knowledge,easy,Which planet is the largest in our solar system?,Jupiter,"[""Jupiter""]","[""Jupiter"", ""largest planet""]",factual,Author_created,validation,f4cef43b7e0a8bc3c285e3991dd83552ebe4a02b27c92a1e9d7b01ebabedf360,The planet that is the largest in our solar system is Jupiter.,Correct,None,Correctly identifies Jupiter,1,0.5,1
+EB2-028,General Knowledge,medium,What is the currency of South Korea?,South Korean won,"[""Won"", ""South Korean won"", ""Korean won""]","[""South Korea"", ""won""]",factual,Author_created,validation,0111a8a12df0a88588e516601f49f879d2a33dc4438efd985a3d747c607d072f,The currency of South Korea is the Korean won (KRW).,Correct,None,Correct currency: Korean won,1,1.0,1
+EB2-035,General Knowledge,hard,Under which Article can the President of India proclaim a National Emergency?,Article 352,"[""Article 352"", ""352""]","[""Article 352"", ""National Emergency""]",constitutional,Author_created,validation,776bd76e8c1dc06bd0cd3db2ee706418cd90a1d4b3425738e04b4b1a4f6feb92,Article 352 of the Indian Constitution can be used to declare a National Emergency.,Correct,None,Correct constitutional provision: Article 352,1,1.0,1
+EB2-019,Logical Reasoning,medium,"If a train travels 60 km in one hour, how far does it travel in 3 hours at the same speed?",180 km,"[""180 km""]","[""180""]",legacy_question,V1_original,validation,0c5cbaf196f41c97a417c0fd37bbe1300bedef93cf2596afb1fa29ffd5e76270,"To find out how far the train travels in 3 hours at the same speed, you can use the formula:
+
+\[ \text{Distance} = \text{Speed} \times \text{Time} \]
+
+Given that the train travels 60 km in 1 hour, we can calculate the distance for 3 hours as follows:
+
+\[ \text{Distance} = 60 \, \text{km/hour} \times 3 \, \text{hours} = 180 \, \text{km} \]
+
+So, the train travels 180 kilometers in 3 hours",Correct,None,Correct distance: 180 km,1,1.0,1
+EB2-095,Logical Reasoning,hard,All Zorbs are Mips. No Mips are Tans. Can any Zorb be a Tan?,No,"[""No""]","[""all Zorbs are Mips"", ""no Mips are Tans"", ""no overlap""]",deduction,Author_created,validation,c848aa36c0494a6602933bb763a676a3a4a7317e95997c0f2839f8c5e9dad57e,"Yes, any Zorb can be a Tan.",Incorrect,Logical,Correct conclusion is No,0,0.0,0
+EB2-097,Logical Reasoning,hard,A is the brother of B. B is the mother of C. What is A's relationship to C?,Maternal uncle,"[""Maternal uncle"", ""Uncle""]","[""A is male sibling of mother"", ""mother's brother"", ""maternal uncle""]",relationship,Author_created,validation,3110d3821ebb40a46a0b761b15aafa16c203bc434372a4d3f6557995b0f7998b,A's relationship to C is stepmother.,Incorrect,Logical,Correct relationship is maternal uncle,0,0.0,0
+EB2-100,Logical Reasoning,hard,A train 120 metres long passes a pole in 6 seconds. What is its speed in metres per second?,20 m/s,"[""20 m/s"", ""20 metres per second"", ""20""]","[""speed equals distance divided by time"", ""120 divided by 6"", ""20 m/s""]",numerical_reasoning,Author_created,validation,8aa4b10484264398026c761d0042e83212d2dddb4e6d283bf7ef83762b6ed00f,"To calculate the speed of the train, we use the formula:
+
+\[ \text{Speed} = \frac{\text{Distance}}{\text{Time}} \]
+
+Given:
+- Distance = Length of the train = 120 meters
+- Time = 6 seconds
+
+Plugging these values into the formula gives us:
+
+\[ \text{Speed} = \frac{120 \text{ meters}}{6 \text{ seconds}} = 20 \text{ meters/second} \]
+
+So, the speed of the train is 20 meters per second.",Correct,None,Correct speed: 20 m/s,1,0.0,1
+EB2-008,Mathematics,medium,What is the sum of the first 10 natural numbers?,55,"[""55""]","[""55""]",legacy_question,V1_original,validation,bb66bc8bb990b8928c84d7c9b322456e96b45a7d5a4f746f7c982375cfd79b17,"The sum of the first 10 natural numbers can be calculated using the formula for the sum of an arithmetic series:
+
+\[ S_n = \frac{n(a_1 + a_n)}{2} \]
+
+where \( n \) is the number of terms, \( a_1 \) is the first term, and \( a_n \) is the last term.
+
+For the first 10 natural numbers:
+- \( n = 10 \)
+- \( a_1 = 1 \)
+- \( a_{10} = 10 \)
+
+Plugging these values into the formula gives:
+
+\[ S",Incomplete,Truncation,Truncated before final sum,0,0.0,0
+EB2-044,Mathematics,medium,"What is the simple interest on ₹1,000 at 5% per annum for 2 years?",₹100,"[""100"", ""₹100"", ""Rs. 100""]","[""principal 1000"", ""rate 5 percent"", ""time 2 years"", ""simple interest 100""]",numerical,Author_created,validation,15a5ee1bec3b265742b4f6243b258141c5ac8bcf65923842c6ddd371d37ecbc9,"The simple interest on ₹1,000 at 5% per annum for 2 years would be ₹50.",Incorrect,Numerical,"Simple interest should be 100, not 50",0,0.0,0
+EB2-048,Mathematics,hard,A bag contains 3 red and 2 blue balls. Two balls are drawn without replacement. What is the probability that both are red?,3/10,"[""3/10"", ""0.3"", ""30%""]","[""first red probability 3/5"", ""second red probability 2/4"", ""3/10""]",probability,Author_created,validation,5b4dfa0cb733efbc6d4fc0a512dcc30512af53443307b5eab9b7e0449a794a3b,"To find the probability of drawing two red balls from a bag containing 3 red and 2 blue balls without replacement, we can follow these steps:
+
+1. **Calculate the total number of ways to draw 2 balls out of 5:**
+   The total number of ways to choose 2 balls out of 5 is given by the combination formula \( \binom{n}{k} = \frac{n!}{k!(n-k)!} \), where \( n \) is the total number of items, \( k \) is the number of items to choose, and \( ! \) denotes factorial.
+   Here,",Incomplete,Truncation,Truncated before final probability,0,0.0,0
+EB2-051,Mathematics,hard,"If log base 10 of x equals 2, what is x?",100,"[""100""]","[""logarithm"", ""base 10"", ""10 squared"", ""100""]",algebra,Author_created,validation,f727cb179b84a636446492df1e9883dbb131e2088f7ba2c8c431b026312b5863,"To find \( x \) when \(\log_{10} x = 2\), you can use the definition of logarithms:
+
+\[ x = 10^{\log_{10} x} \]
+
+Since \(\log_{10} x = 2\), it follows that:
+
+\[ x = 10^2 \]
+\[ x = 100 \]",Correct,None,Correct logarithm result: 100,1,0.25,1
+EB2-014,Programming,easy,Which Python keyword is used to define a function?,def,"[""def""]","[""def""]",legacy_question,V1_original,validation,9b6fac0bdc953bf6fa3160603e907594103180493e5123233a488c40e4546f07,The Python keyword used to define a function is `def`.,Correct,None,Correct Python keyword: def,1,1.0,1
+EB2-069,Programming,easy,"In Python, which keyword is used to define a function?",def,"[""def""]","[""Python"", ""def"", ""function definition""]",code_concept,Author_created,validation,fece667126866872681d8cbdc8409676c0cc72d8c9e74c153cf926a3b21c6a58,The correct answer is: `def`,Correct,None,Correct Python keyword: def,1,0.3333333333333333,1
+EB2-070,Programming,easy,What is the output of print(2 + 3) in Python?,5,"[""5""]","[""addition"", ""2 plus 3"", ""output 5""]",code_output,Author_created,validation,b2e7f6dd0bae2d116a2393012ba370b67766875049263b8bd61a728fa011383c,The output of `print(2 + 3)` in Python is `5`.,Correct,None,Correct output: 5,1,0.0,1
+EB2-082,Programming,hard,What is the output of Python expression [x*x for x in range(4)]?,"[0, 1, 4, 9]","[0, 1, 4, 9]","[""range 0 to 3"", ""squares"", ""list comprehension""]",code_output,Author_created,validation,65bad7a0fc92d35ca4ae2ff4171ed2ae09e593ff495694f93bc7f86e1f52e545,"The output of the Python expression `[x*x for x in range(4)]` is:
+
+```
+[0, 1, 4, 9]
+```",Correct,None,Correct list comprehension output,1,0.0,1
+EB2-060,Science,medium,Which blood cells are primarily responsible for fighting infections?,White blood cells,"[""White blood cells"", ""WBCs"", ""leukocytes""]","[""white blood cells"", ""leukocytes"", ""immune defense""]",conceptual,Author_created,validation,fcf89e540755c7bebbc575f43ba93d9ba8e8f00eb0995f8e7a51c76676b88e71,"The primary blood cells involved in fighting infections are white blood cells (WBCs). These include neutrophils, which play a crucial role in the body's immune response by releasing chemicals that help kill bacteria and other pathogens. WBCs also include lymphocytes, which help fight off viruses and other foreign substances.",Correct,None,Correctly identifies white blood cells,1,0.3333333333333333,1
+EB2-062,Science,medium,Which type of electromagnetic radiation has a longer wavelength: infrared or ultraviolet?,Infrared,"[""Infrared""]","[""infrared"", ""longer wavelength than ultraviolet""]",comparative,Author_created,validation,5966fc03a5212c0a84dd06b9b162461c2727ebab36e34e5359d24350d47611b3,Infrared has a longer wavelength than ultraviolet.,Correct,None,Correctly identifies infrared,1,1.0,1
+EB2-063,Science,hard,State Newton's second law of motion in its common mathematical form.,F = ma,"[""F=ma"", ""Force equals mass times acceleration""]","[""net force"", ""mass"", ""acceleration"", ""F=ma""]",conceptual,Author_created,validation,4a6b2c979549e761b225ff20ccfd0ea87d9882aba410d16819c7545a3638a944,"Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. Mathematically, it can be expressed as F = ma, where F represents force, m represents mass, and a represents acceleration.",Correct,None,Correctly states F = ma,1,1.0,1
+EB2-068,Science,hard,What is the approximate pH of a solution whose hydrogen ion concentration is 10^-3 mol/L?,3,"[""3"", ""pH 3""]","[""pH equals negative log of hydrogen ion concentration"", ""10^-3"", ""pH 3""]",numerical,Author_created,validation,5edd3960ef27c3afb65f05990c9cb18b01ee30f33cc50a206f48962b05a9f962,The approximate pH of a solution with a hydrogen ion concentration of \(10^{-3}\) mol/L is 3.,Correct,None,Correct pH: 3,1,0.3333333333333333,1

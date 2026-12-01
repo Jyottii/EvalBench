@@ -1,0 +1,21 @@
+question_id,category,difficulty,question,reference_answer,accepted_answers,required_concepts,question_type,source,split
+EB2-002,General Knowledge,easy,Which planet is known as the Red Planet?,Mars,"[""Mars""]","[""Mars""]",legacy_question,V1_original,test
+EB2-025,General Knowledge,medium,On which date did the Constitution of India come into effect?,26 January 1950,"[""26 January 1950"", ""January 26, 1950"", ""26-01-1950""]","[""Constitution of India"", ""26 January 1950""]",factual,Author_created,test
+EB2-030,General Knowledge,medium,Who was the first President of the Republic of India?,Dr. Rajendra Prasad,"[""Rajendra Prasad"", ""Dr. Rajendra Prasad""]","[""Rajendra Prasad"", ""first President of India""]",factual,Author_created,test
+EB2-034,General Knowledge,hard,Which part of the Indian Constitution contains the Directive Principles of State Policy?,Part IV,"[""Part IV"", ""Part 4""]","[""Part IV"", ""Directive Principles of State Policy""]",constitutional,Author_created,test
+EB2-020,Logical Reasoning,medium,"If today is Monday, what day will it be after 10 days?",Thursday,"[""Thursday""]","[""Thursday""]",legacy_question,V1_original,test
+EB2-091,Logical Reasoning,medium,A person walks 5 km north and then 3 km east. In which general direction is the person from the starting point?,Northeast,"[""Northeast"", ""North-East""]","[""north"", ""east"", ""northeast""]",spatial,Author_created,test
+EB2-094,Logical Reasoning,medium,"Five machines make five items in five minutes. At the same rate, how long would 100 machines take to make 100 items?",5 minutes,"[""5 minutes"", ""5""]","[""each machine makes one item in five minutes"", ""parallel production""]",rate_reasoning,Author_created,test
+EB2-098,Logical Reasoning,hard,A number is doubled and then increased by 9 to give 31. What is the original number?,11,"[""11""]","[""2x + 9 = 31"", ""2x = 22"", ""x = 11""]",algebraic_reasoning,Author_created,test
+EB2-005,Mathematics,easy,What is 15 multiplied by 12?,180,"[""180""]","[""180""]",legacy_question,V1_original,test
+EB2-007,Mathematics,medium,What is 25 percent of 200?,50,"[""50""]","[""50""]",legacy_question,V1_original,test
+EB2-037,Mathematics,easy,What is 15 percent of 200?,30,"[""30""]","[""15 percent"", ""200"", ""30""]",numerical,Author_created,test
+EB2-049,Mathematics,hard,What is the derivative of f(x) = 3x² + 4x - 7?,6x + 4,"[""6x+4"", ""6x + 4""]","[""power rule"", ""derivative of 3x squared is 6x"", ""derivative of 4x is 4""]",calculus,Author_created,test
+EB2-072,Programming,easy,What symbol begins a single-line comment in Python?,#,"[""#"", ""hash""]","[""Python comment"", ""hash symbol""]",code_concept,Author_created,test
+EB2-074,Programming,medium,What is the output of len('EvalBench') in Python?,9,"[""9""]","[""string length"", ""nine characters""]",code_output,Author_created,test
+EB2-075,Programming,medium,Which data structure in Python stores unique elements?,Set,"[""set"", ""Set""]","[""set"", ""unique elements""]",code_concept,Author_created,test
+EB2-077,Programming,medium,What is the time complexity of binary search on a sorted array?,O(log n),"[""O(log n)"", ""log n"", ""logarithmic time""]","[""binary search"", ""sorted data"", ""logarithmic time""]",complexity,Author_created,test
+EB2-010,Science,easy,What is the chemical formula of water?,H2O,"[""H2O""]","[""H2O""]",legacy_question,V1_original,test
+EB2-012,Science,medium,What is the powerhouse of the cell?,Mitochondria,"[""Mitochondria""]","[""mitochondria""]",legacy_question,V1_original,test
+EB2-056,Science,easy,Which gas do plants primarily absorb during photosynthesis?,Carbon dioxide,"[""Carbon dioxide"", ""CO2"", ""CO₂""]","[""carbon dioxide"", ""photosynthesis""]",factual,Author_created,test
+EB2-066,Science,hard,What phenomenon explains the bending of light when it passes from one transparent medium to another?,Refraction,"[""Refraction""]","[""light bending"", ""change of medium"", ""refraction""]",conceptual,Author_created,test

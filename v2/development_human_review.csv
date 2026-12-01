@@ -1,0 +1,61 @@
+question_id,human_review_label,error_type,review_notes
+EB2-001,Correct,,Correct capital: Paris
+EB2-004,Correct,,Correct: Pacific Ocean
+EB2-006,Correct,,Correct square root: 12
+EB2-009,Correct,,Correctly identifies carbon dioxide
+EB2-011,Correct,,Correct force: gravity
+EB2-013,Correct,,bool is Python's Boolean data type
+EB2-015,Correct,,Correctly describes ordered and mutable properties
+EB2-016,Correct,,Correctly explains iteration over an iterable
+EB2-017,Correct,,Correct logical conclusion
+EB2-018,Correct,,Correct next number: 10
+EB2-022,Incorrect,Factual,Incorrectly states five continents instead of seven
+EB2-023,Correct,,Correct capital: Tokyo
+EB2-024,Correct,,Correct year: 1945
+EB2-026,Correct,,Correctly identifies the Pacific Ocean
+EB2-027,Incorrect,Factual,Names National Assembly instead of Election Commission of India
+EB2-029,Correct,None,Correctly identifies nitrogen
+EB2-031,Incorrect,Factual,Article 44 instead of Article 17
+EB2-032,Correct,None,Correct: Seventh Schedule
+EB2-033,Incorrect,Incomplete,Describes function but does not name Mandamus
+EB2-036,Correct,None,Correctly identifies Article 14
+EB2-038,Correct,None,Correct percentage: 45
+EB2-039,Correct,None,Correct multiplication: 56
+EB2-040,Correct,None,Correct perimeter: 20 cm
+EB2-041,Incomplete,Truncation,Truncates before stating x = 5
+EB2-042,Incorrect,Numerical,"Mean should be 8, not 9"
+EB2-043,Correct,None,Correct average speed: 50 km/h
+EB2-045,Incomplete,Truncation,Truncates before calculating probability
+EB2-046,Incomplete,Truncation,Truncates during area calculation
+EB2-047,Correct,None,Correct roots: 2 and 3
+EB2-050,Incomplete,Truncation,Truncates before calculating 10th term
+EB2-052,Incomplete,Truncation,Truncates before calculating base distance
+EB2-053,Correct,None,Correct SI unit: Pascal
+EB2-054,Correct,None,Correctly identifies heart
+EB2-055,Correct,None,Correctly identifies gravity
+EB2-057,Correct,None,Correct SI unit: ampere
+EB2-058,Correct,None,Correctly identifies nucleus
+EB2-059,Correct,None,Correct neutral pH: 7
+EB2-061,Correct,None,Correctly identifies evaporation
+EB2-064,Correct,None,Correct DNA base pairing: thymine
+EB2-065,Correct,None,Correct DNA polymerase function
+EB2-067,Incorrect,Conceptual,Confuses series and parallel circuits
+EB2-071,Correct,None,Correctly identifies Python list
+EB2-073,Correct,None,Correct floor division output: 3
+EB2-076,Correct,None,Correct Boolean output: False
+EB2-078,Correct,None,Correctly explains encapsulation
+EB2-079,Correct,None,Correctly explains shared mutable list reference
+EB2-080,Correct,None,Correct average-case complexity: O(1)
+EB2-081,Correct,None,Correct explanation of race condition
+EB2-083,Incorrect,Incomplete,Omits separate process address spaces versus shared thread memory
+EB2-084,Correct,None,Correctly explains atomicity
+EB2-085,Correct,None,Correct next number: 10
+EB2-086,Correct,None,Correct logical conclusion
+EB2-087,Correct,None,Correctly identifies A as tallest
+EB2-088,Incorrect,Numerical,"Correct answer is 730 days, not 28"
+EB2-089,Incorrect,Numerical,"Correct next number is 48, not 72"
+EB2-090,Incorrect,Logical,"Correct code is EPH, not CBX"
+EB2-092,Incorrect,Logical,"17 days after Monday is Thursday, not Sunday"
+EB2-093,Correct,None,Correct analogy: eating
+EB2-096,Incomplete,Truncation,Truncates during hour-hand calculation
+EB2-099,Incomplete,Truncation,Truncates before identifying truthful person

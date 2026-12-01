@@ -1,0 +1,21 @@
+question_id,human_review_label,error_type,review_notes
+EB2-002,Correct,None,Correctly identifies Mars
+EB2-005,Correct,None,Correct multiplication result: 180
+EB2-007,Correct,None,Correct percentage result: 50
+EB2-010,Correct,None,Correct chemical formula: H2O
+EB2-012,Correct,None,Correctly identifies mitochondria
+EB2-020,Incorrect,Factual,"Correct day is Thursday, not Friday"
+EB2-025,Incorrect,Factual,Correct date is 26 January 1950
+EB2-030,Incorrect,Factual,Correct first President is Rajendra Prasad
+EB2-034,Incorrect,Factual,"DPSPs are in Part IV, not Article 370"
+EB2-037,Correct,None,Correct percentage result: 30
+EB2-049,Correct,None,Correct derivative: 6x + 4
+EB2-056,Correct,None,Correctly identifies carbon dioxide
+EB2-066,Correct,None,Correctly identifies refraction
+EB2-072,Correct,None,Correct Python comment symbol
+EB2-074,Incorrect,Numerical,"EvalBench has 9 characters, not 10"
+EB2-075,Correct,None,Correctly identifies set
+EB2-077,Correct,None,Correct time complexity: O(log n)
+EB2-091,Incorrect,Logical,Correct direction is Northeast
+EB2-094,Incomplete,Truncation,Truncated before final answer
+EB2-098,Correct,None,Correctly derives x = 11

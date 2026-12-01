@@ -1,0 +1,21 @@
+question_id,human_review_label,error_type,review_notes
+EB2-003,Correct,None,Correctly identifies Shakespeare
+EB2-008,Incomplete,Truncation,Truncated before final sum
+EB2-014,Correct,None,Correct Python keyword: def
+EB2-019,Correct,None,Correct distance: 180 km
+EB2-021,Correct,None,Correctly identifies Jupiter
+EB2-028,Correct,None,Correct currency: Korean won
+EB2-035,Correct,None,Correct constitutional provision: Article 352
+EB2-044,Incorrect,Numerical,"Simple interest should be 100, not 50"
+EB2-048,Incomplete,Truncation,Truncated before final probability
+EB2-051,Correct,None,Correct logarithm result: 100
+EB2-060,Correct,None,Correctly identifies white blood cells
+EB2-062,Correct,None,Correctly identifies infrared
+EB2-063,Correct,None,Correctly states F = ma
+EB2-068,Correct,None,Correct pH: 3
+EB2-069,Correct,None,Correct Python keyword: def
+EB2-070,Correct,None,Correct output: 5
+EB2-082,Correct,None,Correct list comprehension output
+EB2-095,Incorrect,Logical,Correct conclusion is No
+EB2-097,Incorrect,Logical,Correct relationship is maternal uncle
+EB2-100,Correct,None,Correct speed: 20 m/s

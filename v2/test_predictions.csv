@@ -1,0 +1,59 @@
+question_id,category,difficulty,question,reference_answer,accepted_answers,required_concepts,question_type,source,split,question_sha256,model_answer,human_review_label,error_type,review_notes,accepted_match,concept_coverage,predicted_correct
+EB2-002,General Knowledge,easy,Which planet is known as the Red Planet?,Mars,"[""Mars""]","[""Mars""]",legacy_question,V1_original,test,77a8c8201a73cc6bba9253c901ce09aa50d3baad0fb6b2fc0d6c6a0d680b2acf,The planet known as the Red Planet is Mars.,Correct,None,Correctly identifies Mars,1,1.0,1
+EB2-025,General Knowledge,medium,On which date did the Constitution of India come into effect?,26 January 1950,"[""26 January 1950"", ""January 26, 1950"", ""26-01-1950""]","[""Constitution of India"", ""26 January 1950""]",factual,Author_created,test,a7b469a7ce1baf7c994fa44e9f0db3274079c9ede85331a70905a888482d9b4c,The Constitution of India came into effect on 1 January 1950.,Incorrect,Factual,Correct date is 26 January 1950,0,0.5,0
+EB2-030,General Knowledge,medium,Who was the first President of the Republic of India?,Dr. Rajendra Prasad,"[""Rajendra Prasad"", ""Dr. Rajendra Prasad""]","[""Rajendra Prasad"", ""first President of India""]",factual,Author_created,test,85ebbebd9c78a3a31f6c863f3edc711fde1b1f2acc23aafaa43a176b2a4269fe,The first president of the Republic of India was Jawaharlal Nehru.,Incorrect,Factual,Correct first President is Rajendra Prasad,0,0.0,0
+EB2-034,General Knowledge,hard,Which part of the Indian Constitution contains the Directive Principles of State Policy?,Part IV,"[""Part IV"", ""Part 4""]","[""Part IV"", ""Directive Principles of State Policy""]",constitutional,Author_created,test,a577b3747da43e7541b6ce3517da4d445b139ab59ba2e6ba835ef079ae918446,The Directive Principles of State Policy are contained in Article 370 of the Indian Constitution.,Incorrect,Factual,"DPSPs are in Part IV, not Article 370",0,0.5,0
+EB2-020,Logical Reasoning,medium,"If today is Monday, what day will it be after 10 days?",Thursday,"[""Thursday""]","[""Thursday""]",legacy_question,V1_original,test,c1cfd0545d7375140ae671a495fceecf396a74425069743fc57417e6a9d82b24,"After 10 days from today (Monday), it will be Friday.",Incorrect,Factual,"Correct day is Thursday, not Friday",0,0.0,0
+EB2-091,Logical Reasoning,medium,A person walks 5 km north and then 3 km east. In which general direction is the person from the starting point?,Northeast,"[""Northeast"", ""North-East""]","[""north"", ""east"", ""northeast""]",spatial,Author_created,test,ff367e62defd9561a49c20526fdf4f1c2eaec5c3c960034e536bebe4f583dcd4,The person is 4 km west of the starting point.,Incorrect,Logical,Correct direction is Northeast,0,0.0,0
+EB2-094,Logical Reasoning,medium,"Five machines make five items in five minutes. At the same rate, how long would 100 machines take to make 100 items?",5 minutes,"[""5 minutes"", ""5""]","[""each machine makes one item in five minutes"", ""parallel production""]",rate_reasoning,Author_created,test,d21566ef5afdae7fe7950b09ed42e9ac27b84e16cb09813c88e977ae570b5aba,"To solve this problem, we need to determine the production rate of the machines and then use that rate to find out how long it takes for 100 machines to produce 100 items.
+
+First, let's calculate the production rate per machine:
+- Five machines make five items in five minutes.
+- Therefore, each machine makes one item in five minutes.
+
+Next, we need to find out how many items one machine can make in one minute:
+\[ \text{Items per minute} = \frac{5 \text{ items}}{5 \text{ minutes}} = 1 \text{ item/minute} \",Incomplete,Truncation,Truncated before final answer,1,0.5,1
+EB2-098,Logical Reasoning,hard,A number is doubled and then increased by 9 to give 31. What is the original number?,11,"[""11""]","[""2x + 9 = 31"", ""2x = 22"", ""x = 11""]",algebraic_reasoning,Author_created,test,8d74219a922cdb62796a98ce6a51c553544aa2c608663c57c52bee6035628c11,"Let's denote the original number as \( x \).
+
+According to the problem, we have:
+\[ 2x + 9 = 31 \]
+
+To find \( x \), we need to solve this equation step-by-step.
+
+First, subtract 9 from both sides of the equation:
+\[ 2x + 9 - 9 = 31 - 9 \]
+\[ 2x = 22 \]
+
+Next, divide both sides by 2:
+\[ \frac{2x}{2} = \frac{22}{2} \]
+\[ x = 11 \]
+
+So,",Correct,None,Correctly derives x = 11,1,1.0,1
+EB2-005,Mathematics,easy,What is 15 multiplied by 12?,180,"[""180""]","[""180""]",legacy_question,V1_original,test,dab5968a865be11cb264cd73ad88e7a3531196e18dcaac2f05f250e4af073f6b,"To calculate 15 multiplied by 12:
+
+\[ 15 \times 12 = 180 \]
+
+So, 15 times 12 equals 180.",Correct,None,Correct multiplication result: 180,1,1.0,1
+EB2-007,Mathematics,medium,What is 25 percent of 200?,50,"[""50""]","[""50""]",legacy_question,V1_original,test,cd1394ae91d24ba2347bd5f9a11463be5411a86be2842cc460b4f25fa04ec7bc,"To calculate 25% of 200, you can follow these steps:
+
+1. Convert the percentage to a decimal: \( 25\% = \frac{25}{100} = 0.25 \)
+2. Multiply the decimal by the number: \( 0.25 \times 200 = 50 \)
+
+So, 25% of 200 is 50.",Correct,None,Correct percentage result: 50,1,1.0,1
+EB2-037,Mathematics,easy,What is 15 percent of 200?,30,"[""30""]","[""15 percent"", ""200"", ""30""]",numerical,Author_created,test,86d68783c8998596cae7fd52909d7647a382f472779b08411fc6863a6c68e558,"To calculate 15% of 200, you can follow these steps:
+
+1. Convert the percentage to a decimal: \( 15\% = \frac{15}{100} = 0.15 \)
+2. Multiply the decimal by the number: \( 0.15 \times 200 = 30 \)
+
+So, 15% of 200 is 30.",Correct,None,Correct percentage result: 30,1,0.6666666666666666,1
+EB2-049,Mathematics,hard,What is the derivative of f(x) = 3x² + 4x - 7?,6x + 4,"[""6x+4"", ""6x + 4""]","[""power rule"", ""derivative of 3x squared is 6x"", ""derivative of 4x is 4""]",calculus,Author_created,test,1d552efb444aa55790d83a8d713d0a3f445430408cc1c72dacfefc6581d92b00,"The derivative of \( f(x) = 3x^2 + 4x - 7 \) with respect to \( x \) is:
+
+\[ f'(x) = 6x + 4 \]",Correct,None,Correct derivative: 6x + 4,1,0.0,1
+EB2-072,Programming,easy,What symbol begins a single-line comment in Python?,#,"[""#"", ""hash""]","[""Python comment"", ""hash symbol""]",code_concept,Author_created,test,c3d1fabba9c9113444bc059be5d628480c00bc02adda09f67331e440880d9d8c,The symbol that begins a single-line comment in Python is `#`.,Correct,None,Correct Python comment symbol,0,0.0,0
+EB2-074,Programming,medium,What is the output of len('EvalBench') in Python?,9,"[""9""]","[""string length"", ""nine characters""]",code_output,Author_created,test,0af15e940b682c0138d24669be340d4409e1121be0cd70f2f6346dc1bc18019e,The output of `len('EvalBench')` in Python is 10.,Incorrect,Numerical,"EvalBench has 9 characters, not 10",0,0.0,0
+EB2-075,Programming,medium,Which data structure in Python stores unique elements?,Set,"[""set"", ""Set""]","[""set"", ""unique elements""]",code_concept,Author_created,test,2e9a924f336b736796d11341428da408b3df0463c0e3b8ff5b4833eb5a1ffded,Python uses a set data structure to store unique elements. A set is an unordered collection of unique elements.,Correct,None,Correctly identifies set,1,1.0,1
+EB2-077,Programming,medium,What is the time complexity of binary search on a sorted array?,O(log n),"[""O(log n)"", ""log n"", ""logarithmic time""]","[""binary search"", ""sorted data"", ""logarithmic time""]",complexity,Author_created,test,1889eb14f40170d804b42f4d18d8203ccaa53f33fad3a17fa5cea4464ede12ac,The time complexity of binary search on a sorted array is O(log n). This means that the number of comparisons required to find an element in the array increases by approximately log n with each iteration of the algorithm.,Correct,None,Correct time complexity: O(log n),1,0.3333333333333333,1
+EB2-010,Science,easy,What is the chemical formula of water?,H2O,"[""H2O""]","[""H2O""]",legacy_question,V1_original,test,955162843e2c281459ce6ad31b9a5db35b773c1323d4f00559fa15e314e1ebdb,The chemical formula for water is H2O.,Correct,None,Correct chemical formula: H2O,1,1.0,1
+EB2-012,Science,medium,What is the powerhouse of the cell?,Mitochondria,"[""Mitochondria""]","[""mitochondria""]",legacy_question,V1_original,test,59bac3a5c8cce796c9e20f2559bcc947cb59ea6c97941cc371c402ac3b7d9881,The powerhouse of a cell is the mitochondria.,Correct,None,Correctly identifies mitochondria,1,1.0,1
+EB2-056,Science,easy,Which gas do plants primarily absorb during photosynthesis?,Carbon dioxide,"[""Carbon dioxide"", ""CO2"", ""CO₂""]","[""carbon dioxide"", ""photosynthesis""]",factual,Author_created,test,419ece10e9abfc81ca8e26e30323f38d875dc08874bf233caffaed5a9d11c705,Plants primarily absorb carbon dioxide (CO2) during photosynthesis.,Correct,None,Correctly identifies carbon dioxide,1,1.0,1
+EB2-066,Science,hard,What phenomenon explains the bending of light when it passes from one transparent medium to another?,Refraction,"[""Refraction""]","[""light bending"", ""change of medium"", ""refraction""]",conceptual,Author_created,test,cb3961362024c67a08896c551d1b2257d05195871b1482373f0c4c751b4b64f2,"The phenomenon that explains the bending of light when it passes from one transparent medium to another is called refraction. Refraction occurs because different mediums have varying speeds of light, causing the light rays to bend as they pass through the boundary between the two media.",Correct,None,Correctly identifies refraction,1,0.3333333333333333,1

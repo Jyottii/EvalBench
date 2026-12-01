@@ -204,3 +204,16 @@ and model response quality.
 
 *EvalBench is an experimental pilot platform, not a production-grade
 LLM certification or factuality verification system.*
+
+
+## EvalBench 2.0
+
+The expanded 100-question benchmark, locked evaluator experiments,
+held-out test results and final report are available in the
+[`v2/`](v2/) directory.
+
+**Held-out test accuracy: 90%.**
+**Combined benchmark accuracy: 92%.**
+
+See [`v2/FINAL_REPORT.md`](v2/FINAL_REPORT.md) for methodology,
+metrics and limitations.

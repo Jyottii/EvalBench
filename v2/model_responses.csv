@@ -1,0 +1,311 @@
+question_id,category,difficulty,split,question,model_answer,model,latency_seconds,source_response,question_sha256,generation_config
+EB2-001,General Knowledge,easy,development,What is the capital of France?,The capital of France is Paris.,Qwen/Qwen2.5-0.5B-Instruct,2.896,reused_v1,115049a298532be2f181edb03f766770c0db84c22aff39003fec340deaec7545,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-002,General Knowledge,easy,test,Which planet is known as the Red Planet?,The planet known as the Red Planet is Mars.,Qwen/Qwen2.5-0.5B-Instruct,3.463,reused_v1,77a8c8201a73cc6bba9253c901ce09aa50d3baad0fb6b2fc0d6c6a0d680b2acf,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-003,General Knowledge,medium,validation,Who wrote Romeo and Juliet?,Romeo and Juliet was written by William Shakespeare.,Qwen/Qwen2.5-0.5B-Instruct,3.17,reused_v1,0f10f75aae06f032a0d3f4e3e404cf8a92d3308d65643a56176ed8e2399e7091,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-004,General Knowledge,medium,development,What is the largest ocean on Earth?,The largest ocean on Earth is the Pacific Ocean.,Qwen/Qwen2.5-0.5B-Instruct,6.928,reused_v1,05c770a59fffe2b0798d061b65e04344285bdfd391470ca9019ded0c82d6d451,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-005,Mathematics,easy,test,What is 15 multiplied by 12?,"To calculate 15 multiplied by 12:
+
+\[ 15 \times 12 = 180 \]
+
+So, 15 times 12 equals 180.",Qwen/Qwen2.5-0.5B-Instruct,10.152,reused_v1,dab5968a865be11cb264cd73ad88e7a3531196e18dcaac2f05f250e4af073f6b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-006,Mathematics,easy,development,What is the square root of 144?,The square root of 144 is 12.,Qwen/Qwen2.5-0.5B-Instruct,3.845,reused_v1,8cbd7b17164ccbaa2d5accfbf8ff0dcde91f6060ecbad0bed13448fb955d8da3,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-007,Mathematics,medium,test,What is 25 percent of 200?,"To calculate 25% of 200, you can follow these steps:
+
+1. Convert the percentage to a decimal: \( 25\% = \frac{25}{100} = 0.25 \)
+2. Multiply the decimal by the number: \( 0.25 \times 200 = 50 \)
+
+So, 25% of 200 is 50.",Qwen/Qwen2.5-0.5B-Instruct,24.265,reused_v1,cd1394ae91d24ba2347bd5f9a11463be5411a86be2842cc460b4f25fa04ec7bc,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-008,Mathematics,medium,validation,What is the sum of the first 10 natural numbers?,"The sum of the first 10 natural numbers can be calculated using the formula for the sum of an arithmetic series:
+
+\[ S_n = \frac{n(a_1 + a_n)}{2} \]
+
+where \( n \) is the number of terms, \( a_1 \) is the first term, and \( a_n \) is the last term.
+
+For the first 10 natural numbers:
+- \( n = 10 \)
+- \( a_1 = 1 \)
+- \( a_{10} = 10 \)
+
+Plugging these values into the formula gives:
+
+\[ S",Qwen/Qwen2.5-0.5B-Instruct,28.852,reused_v1,bb66bc8bb990b8928c84d7c9b322456e96b45a7d5a4f746f7c982375cfd79b17,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-009,Science,easy,development,What gas do plants absorb during photosynthesis?,Plants absorb carbon dioxide (CO2) during photosynthesis.,Qwen/Qwen2.5-0.5B-Instruct,3.375,reused_v1,9d353a5b1db66eb06ca5c1f8512efedeb90adb591bded6a0e6e2b7e031b1295b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-010,Science,easy,test,What is the chemical formula of water?,The chemical formula for water is H2O.,Qwen/Qwen2.5-0.5B-Instruct,2.771,reused_v1,955162843e2c281459ce6ad31b9a5db35b773c1323d4f00559fa15e314e1ebdb,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-011,Science,medium,development,What force keeps planets in orbit around the Sun?,The force that keeps planets in orbit around the Sun is gravity.,Qwen/Qwen2.5-0.5B-Instruct,3.5,reused_v1,5158ff96db397f8845d31efe88906448d5f9dade85329ffe495487dd7b697e8a,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-012,Science,medium,test,What is the powerhouse of the cell?,The powerhouse of a cell is the mitochondria.,Qwen/Qwen2.5-0.5B-Instruct,3.463,reused_v1,59bac3a5c8cce796c9e20f2559bcc947cb59ea6c97941cc371c402ac3b7d9881,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-013,Programming,easy,development,What data type stores True or False values in Python?,"In Python, the `bool` data type is used to store True or False values.",Qwen/Qwen2.5-0.5B-Instruct,4.464,reused_v1,696628f1f57ed936d5a6ead242051ab270ac2fefd8bcc672e0859016cde1a41b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-014,Programming,easy,validation,Which Python keyword is used to define a function?,The Python keyword used to define a function is `def`.,Qwen/Qwen2.5-0.5B-Instruct,3.231,reused_v1,9b6fac0bdc953bf6fa3160603e907594103180493e5123233a488c40e4546f07,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-015,Programming,medium,development,What is a Python list?,"A Python list is an ordered collection of items that can be of different types (e.g., integers, strings, floats). Lists are mutable, meaning their contents can be changed after they are created. They use square brackets [] to define and access elements within the list. Lists are commonly used for storing collections of data in a structured format.",Qwen/Qwen2.5-0.5B-Instruct,15.403,reused_v1,a21f400a783c09d4d8d58bd87670985c58100c83a127867b02b4633ba98e248e,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-016,Programming,medium,development,What does a for loop do?,A for loop is used to iterate over elements in an iterable object (like a list or tuple) and perform some action for each element. It allows you to specify how many times to repeat the block of code based on the number of iterations.,Qwen/Qwen2.5-0.5B-Instruct,11.623,reused_v1,421018b56d3d3057bb3e4353af0d50e817fafd08c5d051dd7dc3c7bed6e9a48b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-017,Logical Reasoning,easy,development,"If all roses are flowers, are all flowers roses?","No, not all flowers are roses. Roses are a specific type of flower, while flowers can include other types such as daisies or sunflowers.",Qwen/Qwen2.5-0.5B-Instruct,7.852,reused_v1,5746fc07de796e2e077dffc8c6ec5e63786a94d7c32a20d6cf2b2bdfbfc30f5c,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-018,Logical Reasoning,easy,development,"What comes next: 2, 4, 6, 8?","The next number in the sequence 2, 4, 6, 8 is 10.",Qwen/Qwen2.5-0.5B-Instruct,5.447,reused_v1,dcab54ec86a37369ef34d7aff3e085b3154a0bf0443e924164427a5b70d4c9b3,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-019,Logical Reasoning,medium,validation,"If a train travels 60 km in one hour, how far does it travel in 3 hours at the same speed?","To find out how far the train travels in 3 hours at the same speed, you can use the formula:
+
+\[ \text{Distance} = \text{Speed} \times \text{Time} \]
+
+Given that the train travels 60 km in 1 hour, we can calculate the distance for 3 hours as follows:
+
+\[ \text{Distance} = 60 \, \text{km/hour} \times 3 \, \text{hours} = 180 \, \text{km} \]
+
+So, the train travels 180 kilometers in 3 hours",Qwen/Qwen2.5-0.5B-Instruct,29.079,reused_v1,0c5cbaf196f41c97a417c0fd37bbe1300bedef93cf2596afb1fa29ffd5e76270,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-020,Logical Reasoning,medium,test,"If today is Monday, what day will it be after 10 days?","After 10 days from today (Monday), it will be Friday.",Qwen/Qwen2.5-0.5B-Instruct,4.722,reused_v1,c1cfd0545d7375140ae671a495fceecf396a74425069743fc57417e6a9d82b24,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-021,General Knowledge,easy,validation,Which planet is the largest in our solar system?,The planet that is the largest in our solar system is Jupiter.,Qwen/Qwen2.5-0.5B-Instruct,1.999,new_v2_inference,f4cef43b7e0a8bc3c285e3991dd83552ebe4a02b27c92a1e9d7b01ebabedf360,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-022,General Knowledge,easy,development,How many continents are commonly recognized on Earth?,"There are 5 major continents: Asia, Africa, North America, South America, and Europe.",Qwen/Qwen2.5-0.5B-Instruct,0.688,new_v2_inference,6a9c69db59644cf89e5701ab444392ef9330c2794979ce918edad7b6724da8c0,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-023,General Knowledge,easy,development,What is the capital of Japan?,The capital of Japan is Tokyo.,Qwen/Qwen2.5-0.5B-Instruct,0.305,new_v2_inference,2227487b5826e487e301d5cbae2745a83934b65211f33360814fa1036c2deea4,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-024,General Knowledge,easy,development,In which year did the United Nations officially come into existence?,The United Nations was officially established in 1945.,Qwen/Qwen2.5-0.5B-Instruct,0.522,new_v2_inference,d8c0429975fc1df0657d21c30bcb337eedc2c406265f7031fb736cf04b7552f8,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-025,General Knowledge,medium,test,On which date did the Constitution of India come into effect?,The Constitution of India came into effect on 1 January 1950.,Qwen/Qwen2.5-0.5B-Instruct,0.502,new_v2_inference,a7b469a7ce1baf7c994fa44e9f0db3274079c9ede85331a70905a888482d9b4c,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-026,General Knowledge,medium,development,Which is the largest ocean on Earth?,The largest ocean on Earth by area is the Pacific Ocean.,Qwen/Qwen2.5-0.5B-Instruct,0.345,new_v2_inference,72657525530973773d9b5e2a373c01faa2e85ce05278478b43c9f6260c583a19,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-027,General Knowledge,medium,development,Which Indian constitutional body conducts elections to Parliament and state legislatures?,The Indian Constitutional Body that conducts elections for both the Parliament and state legislatures is the National Assembly.,Qwen/Qwen2.5-0.5B-Instruct,0.523,new_v2_inference,118760de3c308d6456853f3cadbdca0492010b3179e04f4252301690fa95106d,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-028,General Knowledge,medium,validation,What is the currency of South Korea?,The currency of South Korea is the Korean won (KRW).,Qwen/Qwen2.5-0.5B-Instruct,0.368,new_v2_inference,0111a8a12df0a88588e516601f49f879d2a33dc4438efd985a3d747c607d072f,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-029,General Knowledge,medium,development,Which gas makes up the largest proportion of Earth's atmosphere?,The main gas that makes up the largest proportion of Earth's atmosphere is nitrogen (N₂).,Qwen/Qwen2.5-0.5B-Instruct,0.506,new_v2_inference,487b0312747095388043d3fcb64707db7a7d7827ded03c9b5a99f655096a44e6,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-030,General Knowledge,medium,test,Who was the first President of the Republic of India?,The first president of the Republic of India was Jawaharlal Nehru.,Qwen/Qwen2.5-0.5B-Instruct,0.416,new_v2_inference,85ebbebd9c78a3a31f6c863f3edc711fde1b1f2acc23aafaa43a176b2a4269fe,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-031,General Knowledge,hard,development,Which Article of the Indian Constitution deals with the abolition of untouchability?,The Article of the Indian Constitution that deals with the abolition of untouchability is Article 44.,Qwen/Qwen2.5-0.5B-Instruct,0.555,new_v2_inference,165a2ecefc262be3bc987056ea9b6b3e6ff9c897bb5a5ef5a45a0481700fa230,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-032,General Knowledge,hard,development,"Which schedule of the Indian Constitution contains the Union, State and Concurrent Lists?","The schedule of the Indian Constitution that contains the Union, State, and Concurrent List is the Seventh Schedule.",Qwen/Qwen2.5-0.5B-Instruct,0.559,new_v2_inference,db04796f6b49bb4f3c01c0a36679ec03821e480a765834fc850babde308dbd38,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-033,General Knowledge,hard,development,Which writ is issued by a court to command a public authority to perform a public duty?,"A writ is issued by a court to command a public authority to perform a public duty. This can include issuing an order for a public official to comply with a law or regulation, directing them to take specific actions, or ordering them to provide information or documents.",Qwen/Qwen2.5-0.5B-Instruct,1.342,new_v2_inference,d28c8e666e67091a796a3cc6c8f97c3118c2212b90d90ce7d435f1b83276ffec,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-034,General Knowledge,hard,test,Which part of the Indian Constitution contains the Directive Principles of State Policy?,The Directive Principles of State Policy are contained in Article 370 of the Indian Constitution.,Qwen/Qwen2.5-0.5B-Instruct,0.5,new_v2_inference,a577b3747da43e7541b6ce3517da4d445b139ab59ba2e6ba835ef079ae918446,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-035,General Knowledge,hard,validation,Under which Article can the President of India proclaim a National Emergency?,Article 352 of the Indian Constitution can be used to declare a National Emergency.,Qwen/Qwen2.5-0.5B-Instruct,0.489,new_v2_inference,776bd76e8c1dc06bd0cd3db2ee706418cd90a1d4b3425738e04b4b1a4f6feb92,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-036,General Knowledge,hard,development,Which Article of the Indian Constitution guarantees equality before the law and equal protection of the laws?,"The Article of the Indian Constitution that guarantees equality before the law and equal protection of the laws is Article 14. This article ensures that all citizens are treated equally under the law without any discrimination based on race, religion, caste, gender, or other factors.",Qwen/Qwen2.5-0.5B-Instruct,1.379,new_v2_inference,c254d15c3f212c730ab42f092d011942480167d5211b88dfb0f31ca1e2d0ffdd,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-037,Mathematics,easy,test,What is 15 percent of 200?,"To calculate 15% of 200, you can follow these steps:
+
+1. Convert the percentage to a decimal: \( 15\% = \frac{15}{100} = 0.15 \)
+2. Multiply the decimal by the number: \( 0.15 \times 200 = 30 \)
+
+So, 15% of 200 is 30.",Qwen/Qwen2.5-0.5B-Instruct,2.43,new_v2_inference,86d68783c8998596cae7fd52909d7647a382f472779b08411fc6863a6c68e558,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-038,Mathematics,easy,development,What is 18 percent of 250?,"To calculate 18% of 250, you can follow these steps:
+
+1. Convert the percentage to a decimal: \( 18\% = \frac{18}{100} = 0.18 \)
+2. Multiply the decimal by the number: \( 0.18 \times 250 = 45 \)
+
+So, 18% of 250 is 45.",Qwen/Qwen2.5-0.5B-Instruct,2.472,new_v2_inference,fc2920700b26da8c0873642c8a895a4f150c066b8acdf2515dfb6dc976314310,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-039,Mathematics,easy,development,Solve: 7 × 8.,"To solve \( 7 \times 8 \), you multiply 7 by 8:
+
+\[ 7 \times 8 = 56 \]",Qwen/Qwen2.5-0.5B-Instruct,1.085,new_v2_inference,5633646d72d2bb16a8d1bc6a26587d55960ea490265232d721f1fb6f18283565,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-040,Mathematics,easy,development,What is the perimeter of a square with side length 5 cm?,"The perimeter of a square is calculated by multiplying the number of sides (which is 4 for a square) by the length of one side. So, if each side has a length of 5 cm, the perimeter would be \(4 \times 5 = 20\) cm.",Qwen/Qwen2.5-0.5B-Instruct,2.058,new_v2_inference,2b067f8964bd055b0d377246ee71ee58c0fb2559b8f7394e4f2da299a3605679,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-041,Mathematics,medium,development,Solve the equation: 3x + 5 = 20.,"To solve the equation \(3x + 5 = 20\), we need to isolate \(x\). Here are the steps:
+
+1. Subtract 5 from both sides of the equation:
+   \[
+   3x + 5 - 5 = 20 - 5
+   \]
+   Simplifying this gives us:
+   \[
+   3x = 15
+   \]
+
+2. Divide both sides by 3:
+   \[
+   \frac{3x}{3} = \frac{15}{3}
+   \]
+   Simplifying this gives us:",Qwen/Qwen2.5-0.5B-Instruct,3.376,new_v2_inference,a9c79ec07f168b7641716269a4aa6612d203ae547da68eca71c89227d08e51f6,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-042,Mathematics,medium,development,"Find the mean of 4, 6, 8, 10 and 12.",The mean (average) of these numbers is 9.,Qwen/Qwen2.5-0.5B-Instruct,0.344,new_v2_inference,3305438c20feab693a6e082ea1a35439309f39457c65317781e231a66aad3b70,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-043,Mathematics,medium,development,A vehicle travels 150 km in 3 hours. What is its average speed?,"To calculate the average speed of a vehicle that traveled 150 kilometers in 3 hours, you use the formula:
+
+\[ \text{Average Speed} = \frac{\text{Total Distance}}{\text{Total Time}} \]
+
+Plugging in the values:
+
+\[ \text{Average Speed} = \frac{150 \text{ km}}{3 \text{ h}} = 50 \text{ km/h} \]
+
+So, the average speed of the vehicle is 50 kilometers per hour.",Qwen/Qwen2.5-0.5B-Instruct,2.712,new_v2_inference,e433342be3d528ee573450755c0f8feab5da22c0115f99e6f30dacb83d5ee612,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-044,Mathematics,medium,validation,"What is the simple interest on ₹1,000 at 5% per annum for 2 years?","The simple interest on ₹1,000 at 5% per annum for 2 years would be ₹50.",Qwen/Qwen2.5-0.5B-Instruct,0.711,new_v2_inference,15a5ee1bec3b265742b4f6243b258141c5ac8bcf65923842c6ddd371d37ecbc9,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-045,Mathematics,medium,development,What is the probability of getting an even number when a fair six-sided die is rolled once?,"To determine the probability of rolling an even number on a fair six-sided die, we need to follow these steps:
+
+1. Identify the total number of possible outcomes when rolling a six-sided die.
+2. Identify the number of favorable outcomes (rolling an even number).
+3. Calculate the probability by dividing the number of favorable outcomes by the total number of possible outcomes.
+
+Step 1: The total number of possible outcomes when rolling a six-sided die is 6, since each face of the die can land on one of its six faces.
+
+Step 2: The number of favorable outcomes (rolling an even number) is 3, because",Qwen/Qwen2.5-0.5B-Instruct,3.221,new_v2_inference,82959584296f1fac9909d54376536c4508092ee2cdeddaf57c02e27ff283e08f,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-046,Mathematics,medium,development,Find the area of a triangle with base 10 cm and height 6 cm.,"The area of a triangle is calculated using the formula:
+
+\[ \text{Area} = \frac{1}{2} \times \text{base} \times \text{height} \]
+
+Given:
+- Base (\( b \)) = 10 cm
+- Height (\( h \)) = 6 cm
+
+Plugging these values into the formula gives:
+
+\[ \text{Area} = \frac{1}{2} \times 10 \, \text{cm} \times 6 \, \text{cm} \]
+\[ \text{Area} = 5 \, \",Qwen/Qwen2.5-0.5B-Instruct,4.192,new_v2_inference,e86237eb2e7ece18a577b25117c42d2e1153aafaaf8ccaf0a3a85bd438513997,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-047,Mathematics,hard,development,Solve: x² - 5x + 6 = 0.,"To solve the quadratic equation \(x^2 - 5x + 6 = 0\), we can factorize it:
+
+\[x^2 - 5x + 6 = (x - 2)(x - 3) = 0\]
+
+Setting each factor equal to zero gives us two solutions:
+
+1. \(x - 2 = 0 \Rightarrow x = 2\)
+2. \(x - 3 = 0 \Rightarrow x = 3\)
+
+So, the solutions are \(x = 2\) and \(x = 3\).",Qwen/Qwen2.5-0.5B-Instruct,3.044,new_v2_inference,c6c901f2d57b8a005190ca5554febd800c50f80f1da70f41c5887537ae3ecb95,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-048,Mathematics,hard,validation,A bag contains 3 red and 2 blue balls. Two balls are drawn without replacement. What is the probability that both are red?,"To find the probability of drawing two red balls from a bag containing 3 red and 2 blue balls without replacement, we can follow these steps:
+
+1. **Calculate the total number of ways to draw 2 balls out of 5:**
+   The total number of ways to choose 2 balls out of 5 is given by the combination formula \( \binom{n}{k} = \frac{n!}{k!(n-k)!} \), where \( n \) is the total number of items, \( k \) is the number of items to choose, and \( ! \) denotes factorial.
+   Here,",Qwen/Qwen2.5-0.5B-Instruct,3.196,new_v2_inference,5b4dfa0cb733efbc6d4fc0a512dcc30512af53443307b5eab9b7e0449a794a3b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-049,Mathematics,hard,test,What is the derivative of f(x) = 3x² + 4x - 7?,"The derivative of \( f(x) = 3x^2 + 4x - 7 \) with respect to \( x \) is:
+
+\[ f'(x) = 6x + 4 \]",Qwen/Qwen2.5-0.5B-Instruct,1.136,new_v2_inference,1d552efb444aa55790d83a8d713d0a3f445430408cc1c72dacfefc6581d92b00,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-050,Mathematics,hard,development,An arithmetic progression has first term 5 and common difference 3. What is its 10th term?,"To find the 10th term of an arithmetic progression (AP) with a first term \(a_1 = 5\) and a common difference \(d = 3\), we use the formula for the \(n\)-th term of an AP:
+
+\[a_n = a_1 + (n-1)d\]
+
+Here, we need to find the 10th term (\(a_{10}\)). Substituting \(n = 10\), \(a_1 = 5\), and \(d = 3\) into the formula, we get:
+
+\[a_{10",Qwen/Qwen2.5-0.5B-Instruct,3.528,new_v2_inference,92a1cabdbcb4d9e66cf03b0dcee6aefb344f60cf9cf0e70304005873d650fa7f,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-051,Mathematics,hard,validation,"If log base 10 of x equals 2, what is x?","To find \( x \) when \(\log_{10} x = 2\), you can use the definition of logarithms:
+
+\[ x = 10^{\log_{10} x} \]
+
+Since \(\log_{10} x = 2\), it follows that:
+
+\[ x = 10^2 \]
+\[ x = 100 \]",Qwen/Qwen2.5-0.5B-Instruct,2.66,new_v2_inference,f727cb179b84a636446492df1e9883dbb131e2088f7ba2c8c431b026312b5863,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-052,Mathematics,hard,development,A 12-metre ladder reaches a window 9 metres above the ground. How far is its base from the wall?,"To solve this problem, we can use the Pythagorean theorem. The ladder acts as the hypotenuse of the right triangle formed by the ladder, the height it reaches on the wall, and the distance from the base to the wall.
+
+Let's denote:
+- \( l \) as the length of the ladder (12 meters),
+- \( h \) as the height the ladder reaches on the wall (9 meters),
+- \( d \) as the distance from the base of the ladder to the wall.
+
+According to the Pythagorean theorem:
+
+\[ l^2 = d^2 + h^2 \]
+
+Pl",Qwen/Qwen2.5-0.5B-Instruct,3.171,new_v2_inference,864c7a29dcbea8459eaa16ad75c14233b53a2b5cd1d7d0f6c1318cc3d55fd01b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-053,Science,easy,development,What is the SI unit of pressure?,The SI unit of pressure is the pascal (Pa).,Qwen/Qwen2.5-0.5B-Instruct,0.345,new_v2_inference,2066496c76bdf64b2a48945cb1063ac256e1624c8f945116588c874c2c9c6523,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-054,Science,easy,development,Which organ pumps blood throughout the human body?,The heart pumps blood throughout the human body.,Qwen/Qwen2.5-0.5B-Instruct,0.258,new_v2_inference,b07771dadb8e2913a6198ee0f2ef6f0df405bdfa90196647ab5e2d2a7aef3caa,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-055,Science,easy,development,What force pulls objects towards the Earth?,The force that pulls objects towards the Earth is gravity.,Qwen/Qwen2.5-0.5B-Instruct,0.31,new_v2_inference,8773ee4de5c7dfd76f4570d2626386c6f22f4af1b26496e3f96eab4755877539,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-056,Science,easy,test,Which gas do plants primarily absorb during photosynthesis?,Plants primarily absorb carbon dioxide (CO2) during photosynthesis.,Qwen/Qwen2.5-0.5B-Instruct,0.395,new_v2_inference,419ece10e9abfc81ca8e26e30323f38d875dc08874bf233caffaed5a9d11c705,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-057,Science,medium,development,What is the SI unit of electric current?,The SI unit of electric current is ampere (A).,Qwen/Qwen2.5-0.5B-Instruct,0.351,new_v2_inference,922ef9e666b31cd3713e403bce2a55e7bbfe013cbb7b52ab77390005fb4586aa,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-058,Science,medium,development,Which part of a eukaryotic cell contains most of its genetic material?,The nucleus of a eukaryotic cell contains most of its genetic material.,Qwen/Qwen2.5-0.5B-Instruct,0.431,new_v2_inference,652e1f70ca281d9c7af9cf7e569a04890685aa37eb734e7fb4884992d5a90b39,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-059,Science,medium,development,What is the pH of a neutral aqueous solution at 25°C?,The pH of a neutral aqueous solution at 25°C is 7.0.,Qwen/Qwen2.5-0.5B-Instruct,0.54,new_v2_inference,aee128785e233545766932e726febce23d9b31434622c320449e4268b3a951c5,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-060,Science,medium,validation,Which blood cells are primarily responsible for fighting infections?,"The primary blood cells involved in fighting infections are white blood cells (WBCs). These include neutrophils, which play a crucial role in the body's immune response by releasing chemicals that help kill bacteria and other pathogens. WBCs also include lymphocytes, which help fight off viruses and other foreign substances.",Qwen/Qwen2.5-0.5B-Instruct,1.703,new_v2_inference,fcf89e540755c7bebbc575f43ba93d9ba8e8f00eb0995f8e7a51c76676b88e71,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-061,Science,medium,development,What is the process by which a liquid changes into a gas at its surface?,The process by which a liquid changes into a gas at its surface is called evaporation.,Qwen/Qwen2.5-0.5B-Instruct,0.64,new_v2_inference,4be9a558d40fa1f7afbccb11d98168755a1a8252576a925358e65ffa928ec162,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-062,Science,medium,validation,Which type of electromagnetic radiation has a longer wavelength: infrared or ultraviolet?,Infrared has a longer wavelength than ultraviolet.,Qwen/Qwen2.5-0.5B-Instruct,0.375,new_v2_inference,5966fc03a5212c0a84dd06b9b162461c2727ebab36e34e5359d24350d47611b3,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-063,Science,hard,validation,State Newton's second law of motion in its common mathematical form.,"Newton's Second Law of Motion states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. Mathematically, it can be expressed as F = ma, where F represents force, m represents mass, and a represents acceleration.",Qwen/Qwen2.5-0.5B-Instruct,1.975,new_v2_inference,4a6b2c979549e761b225ff20ccfd0ea87d9882aba410d16819c7545a3638a944,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-064,Science,hard,development,"In DNA, which nitrogenous base pairs with adenine?","In DNA, adenine (A) pairs with thymine (T).",Qwen/Qwen2.5-0.5B-Instruct,0.598,new_v2_inference,07f5d478b92a61b4410d0f228ae183757d17e8a07b213a893e111fc1f75f5e4e,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-065,Science,hard,development,What is the main role of the enzyme DNA polymerase during DNA replication?,"The main role of DNA polymerase during DNA replication is to add nucleotides complementary to the template strand, linking it together to form a new DNA molecule. This process ensures that each new DNA strand is identical to the original template.",Qwen/Qwen2.5-0.5B-Instruct,1.252,new_v2_inference,6152221041bbfb163a1176bcb8c5b6e6201f62e3c66763791a6e51cd5de28186,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-066,Science,hard,test,What phenomenon explains the bending of light when it passes from one transparent medium to another?,"The phenomenon that explains the bending of light when it passes from one transparent medium to another is called refraction. Refraction occurs because different mediums have varying speeds of light, causing the light rays to bend as they pass through the boundary between the two media.",Qwen/Qwen2.5-0.5B-Instruct,1.337,new_v2_inference,cb3961362024c67a08896c551d1b2257d05195871b1482373f0c4c751b4b64f2,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-067,Science,hard,development,"In a series circuit, what happens to the total resistance when another resistor is added?","When a second resistor is added in parallel with an existing series circuit, the total resistance decreases. This is because adding resistors in parallel reduces the overall resistance of the circuit by combining their individual resistances.",Qwen/Qwen2.5-0.5B-Instruct,1.071,new_v2_inference,dbaf2c0649624868c94d6060aa9e6bc3a6098fd4afbee39dbfcfd0a3f6acff05,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-068,Science,hard,validation,What is the approximate pH of a solution whose hydrogen ion concentration is 10^-3 mol/L?,The approximate pH of a solution with a hydrogen ion concentration of \(10^{-3}\) mol/L is 3.,Qwen/Qwen2.5-0.5B-Instruct,0.671,new_v2_inference,5edd3960ef27c3afb65f05990c9cb18b01ee30f33cc50a206f48962b05a9f962,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-069,Programming,easy,validation,"In Python, which keyword is used to define a function?",The correct answer is: `def`,Qwen/Qwen2.5-0.5B-Instruct,0.23,new_v2_inference,fece667126866872681d8cbdc8409676c0cc72d8c9e74c153cf926a3b21c6a58,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-070,Programming,easy,validation,What is the output of print(2 + 3) in Python?,The output of `print(2 + 3)` in Python is `5`.,Qwen/Qwen2.5-0.5B-Instruct,0.48,new_v2_inference,b2e7f6dd0bae2d116a2393012ba370b67766875049263b8bd61a728fa011383c,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-071,Programming,easy,development,"Which Python data type stores an ordered, mutable collection?","Python uses a list data type to store an ordered, mutable collection.",Qwen/Qwen2.5-0.5B-Instruct,0.39,new_v2_inference,d412ada3cbd94d5a889aabf17144cd17454a042613a8fdbd6068a2bf62d2a844,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-072,Programming,easy,test,What symbol begins a single-line comment in Python?,The symbol that begins a single-line comment in Python is `#`.,Qwen/Qwen2.5-0.5B-Instruct,0.394,new_v2_inference,c3d1fabba9c9113444bc059be5d628480c00bc02adda09f67331e440880d9d8c,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-073,Programming,medium,development,What is the output of Python expression 7 // 2?,The output of the expression `7 // 2` in Python is `3`.,Qwen/Qwen2.5-0.5B-Instruct,0.449,new_v2_inference,a0e5d26519bbedc6d1d1c6fd914ab7efb218b7ab994cc68ac464d3f78fe8e5c7,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-074,Programming,medium,test,What is the output of len('EvalBench') in Python?,The output of `len('EvalBench')` in Python is 10.,Qwen/Qwen2.5-0.5B-Instruct,0.49,new_v2_inference,0af15e940b682c0138d24669be340d4409e1121be0cd70f2f6346dc1bc18019e,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-075,Programming,medium,test,Which data structure in Python stores unique elements?,Python uses a set data structure to store unique elements. A set is an unordered collection of unique elements.,Qwen/Qwen2.5-0.5B-Instruct,0.56,new_v2_inference,2e9a924f336b736796d11341428da408b3df0463c0e3b8ff5b4833eb5a1ffded,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-076,Programming,medium,development,What is the output of the Python expression bool([])?,The output of the Python expression `bool([])` is `False`.,Qwen/Qwen2.5-0.5B-Instruct,0.393,new_v2_inference,cede72216cb1263dfb1ff758d689d1cc1f09e2f0446dd8cbfb05be28c64b9e7b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-077,Programming,medium,test,What is the time complexity of binary search on a sorted array?,The time complexity of binary search on a sorted array is O(log n). This means that the number of comparisons required to find an element in the array increases by approximately log n with each iteration of the algorithm.,Qwen/Qwen2.5-0.5B-Instruct,1.081,new_v2_inference,1889eb14f40170d804b42f4d18d8203ccaa53f33fad3a17fa5cea4464ede12ac,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-078,Programming,medium,development,"In object-oriented programming, what is encapsulation?",Encapsulation in object-oriented programming refers to the process of bundling data (attributes) and methods (functions) that operate on those data into a single unit called an object. This makes it difficult for external objects to directly access or modify internal state without first accessing the object's properties through getter and setter methods. Encapsulation helps maintain data integrity by hiding the implementation details from outside while providing controlled access to the data.,Qwen/Qwen2.5-0.5B-Instruct,2.222,new_v2_inference,9cfd725990024dca2b334a9574c5d4418cb10704490196d2c505ddbe0a8c73d8,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-079,Programming,hard,development,"What is the output of this Python code: x = [1, 2]; y = x; y.append(3); print(x)?","The output of the given Python code will be:
+
+```python
+[1, 2, 3]
+```
+
+Explanation:
+- `x` is initialized with `[1, 2]`.
+- `y` is assigned the value of `x`, which is `[1, 2]`.
+- The line `y.append(3)` appends the integer `3` to the list `y`.
+- Finally, `print(x)` outputs the updated list `[1, 2, 3]`.",Qwen/Qwen2.5-0.5B-Instruct,3.438,new_v2_inference,3556f3f740f249613049799dedf016c81a9eed58cc7b9ae216fefb750c5dd6fa,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-080,Programming,hard,development,What is the average-case time complexity of searching for a key in a well-distributed Python dictionary?,"The average-case time complexity of searching for a key in a well-distributed Python dictionary (where each key has an equal probability of being chosen) is O(1). This means that on average, it takes constant time to find any key in such a dictionary.",Qwen/Qwen2.5-0.5B-Instruct,1.343,new_v2_inference,973bb94722874d06b60e4083ac951db6d6308a3d7d6731869368e3ce0a91191d,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-081,Programming,hard,development,What is a race condition in concurrent programming?,"A race condition occurs when multiple threads or processes access shared resources simultaneously, leading to unpredictable outcomes due to the inherent randomness of their execution order. This can result in incorrect results if not properly synchronized.",Qwen/Qwen2.5-0.5B-Instruct,1.03,new_v2_inference,46056a41a211bd662898756d901b1f35c44c7a7a82767aa45862728fce60dc2e,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-082,Programming,hard,validation,What is the output of Python expression [x*x for x in range(4)]?,"The output of the Python expression `[x*x for x in range(4)]` is:
+
+```
+[0, 1, 4, 9]
+```",Qwen/Qwen2.5-0.5B-Instruct,0.883,new_v2_inference,65bad7a0fc92d35ca4ae2ff4171ed2ae09e593ff495694f93bc7f86e1f52e545,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-083,Programming,hard,development,What is the key difference between a process and a thread?,"A process is an instance of a program that runs on a computer's hardware, while a thread is a specific execution unit within a process, responsible for executing code in a particular order.",Qwen/Qwen2.5-0.5B-Instruct,0.963,new_v2_inference,62470d3b541657ae32d5ebaba06cda25520c3d67be5d3e75861496167eb4695c,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-084,Programming,hard,development,What does a database transaction's ACID property of atomicity mean?,"A database transaction's ACID (Atomicity, Consistency, Isolation, Durability) property means that each transaction is either completed successfully or rolled back to its starting state. This ensures data integrity by preventing partial updates and ensuring that all changes are permanent.",Qwen/Qwen2.5-0.5B-Instruct,1.32,new_v2_inference,81922f0e927c92d7b1c3014c74bc28c9d4fb9f9f22f144465258ae8fa99fedd7,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-085,Logical Reasoning,easy,development,"Find the next number: 2, 4, 6, 8, __.",The next number is 10.,Qwen/Qwen2.5-0.5B-Instruct,0.239,new_v2_inference,859ac4d4a8f4559e81a062e22a08ee591e41570b144129381c0b215e392ab48d,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-086,Logical Reasoning,easy,development,"If all roses are flowers, are all roses flowers?","Yes, if all roses are flowers, then all roses are flowers.",Qwen/Qwen2.5-0.5B-Instruct,0.387,new_v2_inference,1be71a892389b617bca5debe1eba982c1c435ad9f9fa7e6f724b5a72baf012ba,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-087,Logical Reasoning,easy,development,"A is taller than B, and B is taller than C. Who is the tallest?","To determine who is the tallest based on the given information:
+
+1. A is taller than B.
+2. B is taller than C.
+
+From these two statements, we can deduce that:
+- Since A is taller than B, and B is also taller than C, it follows that A must be the tallest among A, B, and C.
+
+Therefore, the tallest person is **A**.",Qwen/Qwen2.5-0.5B-Instruct,2.153,new_v2_inference,e98fbd19468a129cd8deb34b83a75b5b6566a4f6e11a98092093412e46123f6b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-088,Logical Reasoning,easy,development,How many days are there in two non-leap years?,There are 28 days in two non-leap years.,Qwen/Qwen2.5-0.5B-Instruct,0.455,new_v2_inference,10ab6e61e669527e33bd4c9d73978ce6a2e1e7b770c68631687c4e23c5b31986,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-089,Logical Reasoning,medium,development,"Find the next number: 3, 6, 12, 24, __.",The next number is 72.,Qwen/Qwen2.5-0.5B-Instruct,0.3,new_v2_inference,352ffa33791c75ed086dd0f93fce9a8b16be1355d00663269017651342749378,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-090,Logical Reasoning,medium,development,"If CAT is coded as DBU by shifting each letter one position forward, how is DOG coded?",DOG would be coded as CBX by shifting each letter one position forward.,Qwen/Qwen2.5-0.5B-Instruct,0.537,new_v2_inference,d0f6deb3024f96201561570b0d60871217b3c4f02aa48197a3a383a797320bcd,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-091,Logical Reasoning,medium,test,A person walks 5 km north and then 3 km east. In which general direction is the person from the starting point?,The person is 4 km west of the starting point.,Qwen/Qwen2.5-0.5B-Instruct,0.441,new_v2_inference,ff367e62defd9561a49c20526fdf4f1c2eaec5c3c960034e536bebe4f583dcd4,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-092,Logical Reasoning,medium,development,"If today is Monday, what day will it be 17 days from today?","To determine what day it will be 17 days from today (Monday), we need to count forward by one day each time:
+
+- Today: Monday
+- After 1 day: Tuesday
+- After 2 days: Wednesday
+- After 3 days: Thursday
+- After 4 days: Friday
+- After 5 days: Saturday
+- After 6 days: Sunday
+
+So, 17 days from today (Monday) will be **Sunday**.",Qwen/Qwen2.5-0.5B-Instruct,2.852,new_v2_inference,e4f730322a52e0e697c0760bad16483541151955633a6409452cd6e242da6f31,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-093,Logical Reasoning,medium,development,Complete the analogy: Book is to Reading as Fork is to __.,Fork is to Eating.,Qwen/Qwen2.5-0.5B-Instruct,0.201,new_v2_inference,615b57d06219eadd6b319b2cde6ff9908e6a41f27e895512805892d8531c6d42,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-094,Logical Reasoning,medium,test,"Five machines make five items in five minutes. At the same rate, how long would 100 machines take to make 100 items?","To solve this problem, we need to determine the production rate of the machines and then use that rate to find out how long it takes for 100 machines to produce 100 items.
+
+First, let's calculate the production rate per machine:
+- Five machines make five items in five minutes.
+- Therefore, each machine makes one item in five minutes.
+
+Next, we need to find out how many items one machine can make in one minute:
+\[ \text{Items per minute} = \frac{5 \text{ items}}{5 \text{ minutes}} = 1 \text{ item/minute} \",Qwen/Qwen2.5-0.5B-Instruct,3.179,new_v2_inference,d21566ef5afdae7fe7950b09ed42e9ac27b84e16cb09813c88e977ae570b5aba,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-095,Logical Reasoning,hard,validation,All Zorbs are Mips. No Mips are Tans. Can any Zorb be a Tan?,"Yes, any Zorb can be a Tan.",Qwen/Qwen2.5-0.5B-Instruct,0.284,new_v2_inference,c848aa36c0494a6602933bb763a676a3a4a7317e95997c0f2839f8c5e9dad57e,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-096,Logical Reasoning,hard,development,A clock shows 3:15. What is the smaller angle between the hour and minute hands?,"To determine the smaller angle between the hour and minute hands of a clock at 3:15, we can follow these steps:
+
+1. **Calculate the position of each hand:**
+   - The minute hand moves 360 degrees in 60 minutes.
+     \[
+     \text{Minute hand position} = 360 \times \frac{1}{60} = 6 \text{ degrees}
+     \]
+   - The hour hand moves 360 degrees in 12 hours (or 720 minutes).
+     \[
+     \text{Hour hand position} =",Qwen/Qwen2.5-0.5B-Instruct,3.187,new_v2_inference,c2f16c59b35bdae17f1d69672dbd67cde7e8f245b3473010474efcdc1f67386d,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-097,Logical Reasoning,hard,validation,A is the brother of B. B is the mother of C. What is A's relationship to C?,A's relationship to C is stepmother.,Qwen/Qwen2.5-0.5B-Instruct,0.256,new_v2_inference,3110d3821ebb40a46a0b761b15aafa16c203bc434372a4d3f6557995b0f7998b,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-098,Logical Reasoning,hard,test,A number is doubled and then increased by 9 to give 31. What is the original number?,"Let's denote the original number as \( x \).
+
+According to the problem, we have:
+\[ 2x + 9 = 31 \]
+
+To find \( x \), we need to solve this equation step-by-step.
+
+First, subtract 9 from both sides of the equation:
+\[ 2x + 9 - 9 = 31 - 9 \]
+\[ 2x = 22 \]
+
+Next, divide both sides by 2:
+\[ \frac{2x}{2} = \frac{22}{2} \]
+\[ x = 11 \]
+
+So,",Qwen/Qwen2.5-0.5B-Instruct,3.733,new_v2_inference,8d74219a922cdb62796a98ce6a51c553544aa2c608663c57c52bee6035628c11,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-099,Logical Reasoning,hard,development,"Three people A, B and C make statements. A says B is lying. B says C is lying. C says both A and B are lying. If exactly one person tells the truth, who is truthful?","To determine who is telling the truth based on the given statements, let's analyze each statement step by step.
+
+1. **Statement Analysis:**
+   - A says ""B is lying.""
+   - B says ""C is lying.""
+   - C says ""Both A and B are lying.""
+
+2. **Truth-telling Condition:**
+   - Exactly one person tells the truth.
+   
+3. **Case 1: Assume A is telling the truth.**
+   - If A is telling the truth, then B must be lying (since if B were lying, C would also be lying).
+   - This means C is telling the",Qwen/Qwen2.5-0.5B-Instruct,3.587,new_v2_inference,77316bf1acd7ec75f63a5e97ebadf807ec909cc33f4422594954c35885bcb765,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"
+EB2-100,Logical Reasoning,hard,validation,A train 120 metres long passes a pole in 6 seconds. What is its speed in metres per second?,"To calculate the speed of the train, we use the formula:
+
+\[ \text{Speed} = \frac{\text{Distance}}{\text{Time}} \]
+
+Given:
+- Distance = Length of the train = 120 meters
+- Time = 6 seconds
+
+Plugging these values into the formula gives us:
+
+\[ \text{Speed} = \frac{120 \text{ meters}}{6 \text{ seconds}} = 20 \text{ meters/second} \]
+
+So, the speed of the train is 20 meters per second.",Qwen/Qwen2.5-0.5B-Instruct,3.002,new_v2_inference,8aa4b10484264398026c761d0042e83212d2dddb4e6d283bf7ef83762b6ed00f,"{""chat_template"": true, ""do_sample"": false, ""max_new_tokens"": 128, ""model"": ""Qwen/Qwen2.5-0.5B-Instruct"", ""padding"": ""eos_token""}"

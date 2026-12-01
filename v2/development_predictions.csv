@@ -1,0 +1,721 @@
+question_id,evaluator,prediction
+EB2-001,Accepted phrase containment,1
+EB2-004,Accepted phrase containment,1
+EB2-022,Accepted phrase containment,0
+EB2-023,Accepted phrase containment,1
+EB2-024,Accepted phrase containment,1
+EB2-026,Accepted phrase containment,1
+EB2-027,Accepted phrase containment,0
+EB2-029,Accepted phrase containment,1
+EB2-031,Accepted phrase containment,0
+EB2-032,Accepted phrase containment,1
+EB2-033,Accepted phrase containment,0
+EB2-036,Accepted phrase containment,1
+EB2-017,Accepted phrase containment,1
+EB2-018,Accepted phrase containment,1
+EB2-085,Accepted phrase containment,1
+EB2-086,Accepted phrase containment,1
+EB2-087,Accepted phrase containment,1
+EB2-088,Accepted phrase containment,0
+EB2-089,Accepted phrase containment,0
+EB2-090,Accepted phrase containment,0
+EB2-092,Accepted phrase containment,1
+EB2-093,Accepted phrase containment,1
+EB2-096,Accepted phrase containment,0
+EB2-099,Accepted phrase containment,1
+EB2-006,Accepted phrase containment,1
+EB2-038,Accepted phrase containment,1
+EB2-039,Accepted phrase containment,1
+EB2-040,Accepted phrase containment,1
+EB2-041,Accepted phrase containment,1
+EB2-042,Accepted phrase containment,0
+EB2-043,Accepted phrase containment,1
+EB2-045,Accepted phrase containment,0
+EB2-046,Accepted phrase containment,0
+EB2-047,Accepted phrase containment,0
+EB2-050,Accepted phrase containment,0
+EB2-052,Accepted phrase containment,0
+EB2-013,Accepted phrase containment,0
+EB2-015,Accepted phrase containment,0
+EB2-016,Accepted phrase containment,0
+EB2-071,Accepted phrase containment,1
+EB2-073,Accepted phrase containment,1
+EB2-076,Accepted phrase containment,1
+EB2-078,Accepted phrase containment,0
+EB2-079,Accepted phrase containment,1
+EB2-080,Accepted phrase containment,1
+EB2-081,Accepted phrase containment,0
+EB2-083,Accepted phrase containment,0
+EB2-084,Accepted phrase containment,0
+EB2-009,Accepted phrase containment,1
+EB2-011,Accepted phrase containment,1
+EB2-053,Accepted phrase containment,1
+EB2-054,Accepted phrase containment,1
+EB2-055,Accepted phrase containment,1
+EB2-057,Accepted phrase containment,1
+EB2-058,Accepted phrase containment,1
+EB2-059,Accepted phrase containment,1
+EB2-061,Accepted phrase containment,1
+EB2-064,Accepted phrase containment,1
+EB2-065,Accepted phrase containment,0
+EB2-067,Accepted phrase containment,0
+EB2-001,Accepted phrase or numeric match,1
+EB2-004,Accepted phrase or numeric match,1
+EB2-022,Accepted phrase or numeric match,0
+EB2-023,Accepted phrase or numeric match,1
+EB2-024,Accepted phrase or numeric match,1
+EB2-026,Accepted phrase or numeric match,1
+EB2-027,Accepted phrase or numeric match,0
+EB2-029,Accepted phrase or numeric match,1
+EB2-031,Accepted phrase or numeric match,0
+EB2-032,Accepted phrase or numeric match,1
+EB2-033,Accepted phrase or numeric match,0
+EB2-036,Accepted phrase or numeric match,1
+EB2-017,Accepted phrase or numeric match,1
+EB2-018,Accepted phrase or numeric match,1
+EB2-085,Accepted phrase or numeric match,1
+EB2-086,Accepted phrase or numeric match,1
+EB2-087,Accepted phrase or numeric match,1
+EB2-088,Accepted phrase or numeric match,0
+EB2-089,Accepted phrase or numeric match,0
+EB2-090,Accepted phrase or numeric match,0
+EB2-092,Accepted phrase or numeric match,1
+EB2-093,Accepted phrase or numeric match,1
+EB2-096,Accepted phrase or numeric match,0
+EB2-099,Accepted phrase or numeric match,1
+EB2-006,Accepted phrase or numeric match,1
+EB2-038,Accepted phrase or numeric match,1
+EB2-039,Accepted phrase or numeric match,1
+EB2-040,Accepted phrase or numeric match,1
+EB2-041,Accepted phrase or numeric match,1
+EB2-042,Accepted phrase or numeric match,0
+EB2-043,Accepted phrase or numeric match,1
+EB2-045,Accepted phrase or numeric match,0
+EB2-046,Accepted phrase or numeric match,0
+EB2-047,Accepted phrase or numeric match,0
+EB2-050,Accepted phrase or numeric match,0
+EB2-052,Accepted phrase or numeric match,0
+EB2-013,Accepted phrase or numeric match,0
+EB2-015,Accepted phrase or numeric match,0
+EB2-016,Accepted phrase or numeric match,0
+EB2-071,Accepted phrase or numeric match,1
+EB2-073,Accepted phrase or numeric match,1
+EB2-076,Accepted phrase or numeric match,1
+EB2-078,Accepted phrase or numeric match,0
+EB2-079,Accepted phrase or numeric match,1
+EB2-080,Accepted phrase or numeric match,1
+EB2-081,Accepted phrase or numeric match,0
+EB2-083,Accepted phrase or numeric match,0
+EB2-084,Accepted phrase or numeric match,0
+EB2-009,Accepted phrase or numeric match,1
+EB2-011,Accepted phrase or numeric match,1
+EB2-053,Accepted phrase or numeric match,1
+EB2-054,Accepted phrase or numeric match,1
+EB2-055,Accepted phrase or numeric match,1
+EB2-057,Accepted phrase or numeric match,1
+EB2-058,Accepted phrase or numeric match,1
+EB2-059,Accepted phrase or numeric match,1
+EB2-061,Accepted phrase or numeric match,1
+EB2-064,Accepted phrase or numeric match,1
+EB2-065,Accepted phrase or numeric match,0
+EB2-067,Accepted phrase or numeric match,0
+EB2-001,Concept coverage >= 0.25,1
+EB2-004,Concept coverage >= 0.25,1
+EB2-022,Concept coverage >= 0.25,0
+EB2-023,Concept coverage >= 0.25,1
+EB2-024,Concept coverage >= 0.25,1
+EB2-026,Concept coverage >= 0.25,1
+EB2-027,Concept coverage >= 0.25,1
+EB2-029,Concept coverage >= 0.25,1
+EB2-031,Concept coverage >= 0.25,1
+EB2-032,Concept coverage >= 0.25,1
+EB2-033,Concept coverage >= 0.25,1
+EB2-036,Concept coverage >= 0.25,1
+EB2-017,Concept coverage >= 0.25,1
+EB2-018,Concept coverage >= 0.25,1
+EB2-085,Concept coverage >= 0.25,0
+EB2-086,Concept coverage >= 0.25,1
+EB2-087,Concept coverage >= 0.25,0
+EB2-088,Concept coverage >= 0.25,0
+EB2-089,Concept coverage >= 0.25,0
+EB2-090,Concept coverage >= 0.25,0
+EB2-092,Concept coverage >= 0.25,0
+EB2-093,Concept coverage >= 0.25,0
+EB2-096,Concept coverage >= 0.25,0
+EB2-099,Concept coverage >= 0.25,0
+EB2-006,Concept coverage >= 0.25,1
+EB2-038,Concept coverage >= 0.25,1
+EB2-039,Concept coverage >= 0.25,1
+EB2-040,Concept coverage >= 0.25,1
+EB2-041,Concept coverage >= 0.25,1
+EB2-042,Concept coverage >= 0.25,0
+EB2-043,Concept coverage >= 0.25,0
+EB2-045,Concept coverage >= 0.25,0
+EB2-046,Concept coverage >= 0.25,0
+EB2-047,Concept coverage >= 0.25,1
+EB2-050,Concept coverage >= 0.25,1
+EB2-052,Concept coverage >= 0.25,1
+EB2-013,Concept coverage >= 0.25,1
+EB2-015,Concept coverage >= 0.25,1
+EB2-016,Concept coverage >= 0.25,1
+EB2-071,Concept coverage >= 0.25,1
+EB2-073,Concept coverage >= 0.25,0
+EB2-076,Concept coverage >= 0.25,0
+EB2-078,Concept coverage >= 0.25,1
+EB2-079,Concept coverage >= 0.25,0
+EB2-080,Concept coverage >= 0.25,1
+EB2-081,Concept coverage >= 0.25,1
+EB2-083,Concept coverage >= 0.25,1
+EB2-084,Concept coverage >= 0.25,1
+EB2-009,Concept coverage >= 0.25,1
+EB2-011,Concept coverage >= 0.25,1
+EB2-053,Concept coverage >= 0.25,1
+EB2-054,Concept coverage >= 0.25,1
+EB2-055,Concept coverage >= 0.25,1
+EB2-057,Concept coverage >= 0.25,1
+EB2-058,Concept coverage >= 0.25,1
+EB2-059,Concept coverage >= 0.25,1
+EB2-061,Concept coverage >= 0.25,1
+EB2-064,Concept coverage >= 0.25,1
+EB2-065,Concept coverage >= 0.25,1
+EB2-067,Concept coverage >= 0.25,1
+EB2-001,Accepted OR concept >= 0.25,1
+EB2-004,Accepted OR concept >= 0.25,1
+EB2-022,Accepted OR concept >= 0.25,0
+EB2-023,Accepted OR concept >= 0.25,1
+EB2-024,Accepted OR concept >= 0.25,1
+EB2-026,Accepted OR concept >= 0.25,1
+EB2-027,Accepted OR concept >= 0.25,1
+EB2-029,Accepted OR concept >= 0.25,1
+EB2-031,Accepted OR concept >= 0.25,1
+EB2-032,Accepted OR concept >= 0.25,1
+EB2-033,Accepted OR concept >= 0.25,1
+EB2-036,Accepted OR concept >= 0.25,1
+EB2-017,Accepted OR concept >= 0.25,1
+EB2-018,Accepted OR concept >= 0.25,1
+EB2-085,Accepted OR concept >= 0.25,1
+EB2-086,Accepted OR concept >= 0.25,1
+EB2-087,Accepted OR concept >= 0.25,1
+EB2-088,Accepted OR concept >= 0.25,0
+EB2-089,Accepted OR concept >= 0.25,0
+EB2-090,Accepted OR concept >= 0.25,0
+EB2-092,Accepted OR concept >= 0.25,1
+EB2-093,Accepted OR concept >= 0.25,1
+EB2-096,Accepted OR concept >= 0.25,0
+EB2-099,Accepted OR concept >= 0.25,1
+EB2-006,Accepted OR concept >= 0.25,1
+EB2-038,Accepted OR concept >= 0.25,1
+EB2-039,Accepted OR concept >= 0.25,1
+EB2-040,Accepted OR concept >= 0.25,1
+EB2-041,Accepted OR concept >= 0.25,1
+EB2-042,Accepted OR concept >= 0.25,0
+EB2-043,Accepted OR concept >= 0.25,1
+EB2-045,Accepted OR concept >= 0.25,0
+EB2-046,Accepted OR concept >= 0.25,0
+EB2-047,Accepted OR concept >= 0.25,1
+EB2-050,Accepted OR concept >= 0.25,1
+EB2-052,Accepted OR concept >= 0.25,1
+EB2-013,Accepted OR concept >= 0.25,1
+EB2-015,Accepted OR concept >= 0.25,1
+EB2-016,Accepted OR concept >= 0.25,1
+EB2-071,Accepted OR concept >= 0.25,1
+EB2-073,Accepted OR concept >= 0.25,1
+EB2-076,Accepted OR concept >= 0.25,1
+EB2-078,Accepted OR concept >= 0.25,1
+EB2-079,Accepted OR concept >= 0.25,1
+EB2-080,Accepted OR concept >= 0.25,1
+EB2-081,Accepted OR concept >= 0.25,1
+EB2-083,Accepted OR concept >= 0.25,1
+EB2-084,Accepted OR concept >= 0.25,1
+EB2-009,Accepted OR concept >= 0.25,1
+EB2-011,Accepted OR concept >= 0.25,1
+EB2-053,Accepted OR concept >= 0.25,1
+EB2-054,Accepted OR concept >= 0.25,1
+EB2-055,Accepted OR concept >= 0.25,1
+EB2-057,Accepted OR concept >= 0.25,1
+EB2-058,Accepted OR concept >= 0.25,1
+EB2-059,Accepted OR concept >= 0.25,1
+EB2-061,Accepted OR concept >= 0.25,1
+EB2-064,Accepted OR concept >= 0.25,1
+EB2-065,Accepted OR concept >= 0.25,1
+EB2-067,Accepted OR concept >= 0.25,1
+EB2-001,Concept coverage >= 0.40,1
+EB2-004,Concept coverage >= 0.40,1
+EB2-022,Concept coverage >= 0.40,0
+EB2-023,Concept coverage >= 0.40,1
+EB2-024,Concept coverage >= 0.40,1
+EB2-026,Concept coverage >= 0.40,1
+EB2-027,Concept coverage >= 0.40,1
+EB2-029,Concept coverage >= 0.40,1
+EB2-031,Concept coverage >= 0.40,1
+EB2-032,Concept coverage >= 0.40,1
+EB2-033,Concept coverage >= 0.40,0
+EB2-036,Concept coverage >= 0.40,0
+EB2-017,Concept coverage >= 0.40,1
+EB2-018,Concept coverage >= 0.40,1
+EB2-085,Concept coverage >= 0.40,0
+EB2-086,Concept coverage >= 0.40,1
+EB2-087,Concept coverage >= 0.40,0
+EB2-088,Concept coverage >= 0.40,0
+EB2-089,Concept coverage >= 0.40,0
+EB2-090,Concept coverage >= 0.40,0
+EB2-092,Concept coverage >= 0.40,0
+EB2-093,Concept coverage >= 0.40,0
+EB2-096,Concept coverage >= 0.40,0
+EB2-099,Concept coverage >= 0.40,0
+EB2-006,Concept coverage >= 0.40,1
+EB2-038,Concept coverage >= 0.40,1
+EB2-039,Concept coverage >= 0.40,1
+EB2-040,Concept coverage >= 0.40,1
+EB2-041,Concept coverage >= 0.40,1
+EB2-042,Concept coverage >= 0.40,0
+EB2-043,Concept coverage >= 0.40,0
+EB2-045,Concept coverage >= 0.40,0
+EB2-046,Concept coverage >= 0.40,0
+EB2-047,Concept coverage >= 0.40,0
+EB2-050,Concept coverage >= 0.40,0
+EB2-052,Concept coverage >= 0.40,0
+EB2-013,Concept coverage >= 0.40,1
+EB2-015,Concept coverage >= 0.40,1
+EB2-016,Concept coverage >= 0.40,1
+EB2-071,Concept coverage >= 0.40,1
+EB2-073,Concept coverage >= 0.40,0
+EB2-076,Concept coverage >= 0.40,0
+EB2-078,Concept coverage >= 0.40,1
+EB2-079,Concept coverage >= 0.40,0
+EB2-080,Concept coverage >= 0.40,0
+EB2-081,Concept coverage >= 0.40,0
+EB2-083,Concept coverage >= 0.40,0
+EB2-084,Concept coverage >= 0.40,1
+EB2-009,Concept coverage >= 0.40,1
+EB2-011,Concept coverage >= 0.40,1
+EB2-053,Concept coverage >= 0.40,1
+EB2-054,Concept coverage >= 0.40,1
+EB2-055,Concept coverage >= 0.40,1
+EB2-057,Concept coverage >= 0.40,1
+EB2-058,Concept coverage >= 0.40,1
+EB2-059,Concept coverage >= 0.40,0
+EB2-061,Concept coverage >= 0.40,1
+EB2-064,Concept coverage >= 0.40,1
+EB2-065,Concept coverage >= 0.40,0
+EB2-067,Concept coverage >= 0.40,0
+EB2-001,Accepted OR concept >= 0.40,1
+EB2-004,Accepted OR concept >= 0.40,1
+EB2-022,Accepted OR concept >= 0.40,0
+EB2-023,Accepted OR concept >= 0.40,1
+EB2-024,Accepted OR concept >= 0.40,1
+EB2-026,Accepted OR concept >= 0.40,1
+EB2-027,Accepted OR concept >= 0.40,1
+EB2-029,Accepted OR concept >= 0.40,1
+EB2-031,Accepted OR concept >= 0.40,1
+EB2-032,Accepted OR concept >= 0.40,1
+EB2-033,Accepted OR concept >= 0.40,0
+EB2-036,Accepted OR concept >= 0.40,1
+EB2-017,Accepted OR concept >= 0.40,1
+EB2-018,Accepted OR concept >= 0.40,1
+EB2-085,Accepted OR concept >= 0.40,1
+EB2-086,Accepted OR concept >= 0.40,1
+EB2-087,Accepted OR concept >= 0.40,1
+EB2-088,Accepted OR concept >= 0.40,0
+EB2-089,Accepted OR concept >= 0.40,0
+EB2-090,Accepted OR concept >= 0.40,0
+EB2-092,Accepted OR concept >= 0.40,1
+EB2-093,Accepted OR concept >= 0.40,1
+EB2-096,Accepted OR concept >= 0.40,0
+EB2-099,Accepted OR concept >= 0.40,1
+EB2-006,Accepted OR concept >= 0.40,1
+EB2-038,Accepted OR concept >= 0.40,1
+EB2-039,Accepted OR concept >= 0.40,1
+EB2-040,Accepted OR concept >= 0.40,1
+EB2-041,Accepted OR concept >= 0.40,1
+EB2-042,Accepted OR concept >= 0.40,0
+EB2-043,Accepted OR concept >= 0.40,1
+EB2-045,Accepted OR concept >= 0.40,0
+EB2-046,Accepted OR concept >= 0.40,0
+EB2-047,Accepted OR concept >= 0.40,0
+EB2-050,Accepted OR concept >= 0.40,0
+EB2-052,Accepted OR concept >= 0.40,0
+EB2-013,Accepted OR concept >= 0.40,1
+EB2-015,Accepted OR concept >= 0.40,1
+EB2-016,Accepted OR concept >= 0.40,1
+EB2-071,Accepted OR concept >= 0.40,1
+EB2-073,Accepted OR concept >= 0.40,1
+EB2-076,Accepted OR concept >= 0.40,1
+EB2-078,Accepted OR concept >= 0.40,1
+EB2-079,Accepted OR concept >= 0.40,1
+EB2-080,Accepted OR concept >= 0.40,1
+EB2-081,Accepted OR concept >= 0.40,0
+EB2-083,Accepted OR concept >= 0.40,0
+EB2-084,Accepted OR concept >= 0.40,1
+EB2-009,Accepted OR concept >= 0.40,1
+EB2-011,Accepted OR concept >= 0.40,1
+EB2-053,Accepted OR concept >= 0.40,1
+EB2-054,Accepted OR concept >= 0.40,1
+EB2-055,Accepted OR concept >= 0.40,1
+EB2-057,Accepted OR concept >= 0.40,1
+EB2-058,Accepted OR concept >= 0.40,1
+EB2-059,Accepted OR concept >= 0.40,1
+EB2-061,Accepted OR concept >= 0.40,1
+EB2-064,Accepted OR concept >= 0.40,1
+EB2-065,Accepted OR concept >= 0.40,0
+EB2-067,Accepted OR concept >= 0.40,0
+EB2-001,Concept coverage >= 0.50,1
+EB2-004,Concept coverage >= 0.50,1
+EB2-022,Concept coverage >= 0.50,0
+EB2-023,Concept coverage >= 0.50,1
+EB2-024,Concept coverage >= 0.50,1
+EB2-026,Concept coverage >= 0.50,1
+EB2-027,Concept coverage >= 0.50,1
+EB2-029,Concept coverage >= 0.50,1
+EB2-031,Concept coverage >= 0.50,1
+EB2-032,Concept coverage >= 0.50,1
+EB2-033,Concept coverage >= 0.50,0
+EB2-036,Concept coverage >= 0.50,0
+EB2-017,Concept coverage >= 0.50,1
+EB2-018,Concept coverage >= 0.50,1
+EB2-085,Concept coverage >= 0.50,0
+EB2-086,Concept coverage >= 0.50,1
+EB2-087,Concept coverage >= 0.50,0
+EB2-088,Concept coverage >= 0.50,0
+EB2-089,Concept coverage >= 0.50,0
+EB2-090,Concept coverage >= 0.50,0
+EB2-092,Concept coverage >= 0.50,0
+EB2-093,Concept coverage >= 0.50,0
+EB2-096,Concept coverage >= 0.50,0
+EB2-099,Concept coverage >= 0.50,0
+EB2-006,Concept coverage >= 0.50,1
+EB2-038,Concept coverage >= 0.50,1
+EB2-039,Concept coverage >= 0.50,1
+EB2-040,Concept coverage >= 0.50,1
+EB2-041,Concept coverage >= 0.50,1
+EB2-042,Concept coverage >= 0.50,0
+EB2-043,Concept coverage >= 0.50,0
+EB2-045,Concept coverage >= 0.50,0
+EB2-046,Concept coverage >= 0.50,0
+EB2-047,Concept coverage >= 0.50,0
+EB2-050,Concept coverage >= 0.50,0
+EB2-052,Concept coverage >= 0.50,0
+EB2-013,Concept coverage >= 0.50,1
+EB2-015,Concept coverage >= 0.50,1
+EB2-016,Concept coverage >= 0.50,1
+EB2-071,Concept coverage >= 0.50,1
+EB2-073,Concept coverage >= 0.50,0
+EB2-076,Concept coverage >= 0.50,0
+EB2-078,Concept coverage >= 0.50,1
+EB2-079,Concept coverage >= 0.50,0
+EB2-080,Concept coverage >= 0.50,0
+EB2-081,Concept coverage >= 0.50,0
+EB2-083,Concept coverage >= 0.50,0
+EB2-084,Concept coverage >= 0.50,1
+EB2-009,Concept coverage >= 0.50,1
+EB2-011,Concept coverage >= 0.50,1
+EB2-053,Concept coverage >= 0.50,1
+EB2-054,Concept coverage >= 0.50,1
+EB2-055,Concept coverage >= 0.50,1
+EB2-057,Concept coverage >= 0.50,1
+EB2-058,Concept coverage >= 0.50,1
+EB2-059,Concept coverage >= 0.50,0
+EB2-061,Concept coverage >= 0.50,1
+EB2-064,Concept coverage >= 0.50,1
+EB2-065,Concept coverage >= 0.50,0
+EB2-067,Concept coverage >= 0.50,0
+EB2-001,Accepted OR concept >= 0.50,1
+EB2-004,Accepted OR concept >= 0.50,1
+EB2-022,Accepted OR concept >= 0.50,0
+EB2-023,Accepted OR concept >= 0.50,1
+EB2-024,Accepted OR concept >= 0.50,1
+EB2-026,Accepted OR concept >= 0.50,1
+EB2-027,Accepted OR concept >= 0.50,1
+EB2-029,Accepted OR concept >= 0.50,1
+EB2-031,Accepted OR concept >= 0.50,1
+EB2-032,Accepted OR concept >= 0.50,1
+EB2-033,Accepted OR concept >= 0.50,0
+EB2-036,Accepted OR concept >= 0.50,1
+EB2-017,Accepted OR concept >= 0.50,1
+EB2-018,Accepted OR concept >= 0.50,1
+EB2-085,Accepted OR concept >= 0.50,1
+EB2-086,Accepted OR concept >= 0.50,1
+EB2-087,Accepted OR concept >= 0.50,1
+EB2-088,Accepted OR concept >= 0.50,0
+EB2-089,Accepted OR concept >= 0.50,0
+EB2-090,Accepted OR concept >= 0.50,0
+EB2-092,Accepted OR concept >= 0.50,1
+EB2-093,Accepted OR concept >= 0.50,1
+EB2-096,Accepted OR concept >= 0.50,0
+EB2-099,Accepted OR concept >= 0.50,1
+EB2-006,Accepted OR concept >= 0.50,1
+EB2-038,Accepted OR concept >= 0.50,1
+EB2-039,Accepted OR concept >= 0.50,1
+EB2-040,Accepted OR concept >= 0.50,1
+EB2-041,Accepted OR concept >= 0.50,1
+EB2-042,Accepted OR concept >= 0.50,0
+EB2-043,Accepted OR concept >= 0.50,1
+EB2-045,Accepted OR concept >= 0.50,0
+EB2-046,Accepted OR concept >= 0.50,0
+EB2-047,Accepted OR concept >= 0.50,0
+EB2-050,Accepted OR concept >= 0.50,0
+EB2-052,Accepted OR concept >= 0.50,0
+EB2-013,Accepted OR concept >= 0.50,1
+EB2-015,Accepted OR concept >= 0.50,1
+EB2-016,Accepted OR concept >= 0.50,1
+EB2-071,Accepted OR concept >= 0.50,1
+EB2-073,Accepted OR concept >= 0.50,1
+EB2-076,Accepted OR concept >= 0.50,1
+EB2-078,Accepted OR concept >= 0.50,1
+EB2-079,Accepted OR concept >= 0.50,1
+EB2-080,Accepted OR concept >= 0.50,1
+EB2-081,Accepted OR concept >= 0.50,0
+EB2-083,Accepted OR concept >= 0.50,0
+EB2-084,Accepted OR concept >= 0.50,1
+EB2-009,Accepted OR concept >= 0.50,1
+EB2-011,Accepted OR concept >= 0.50,1
+EB2-053,Accepted OR concept >= 0.50,1
+EB2-054,Accepted OR concept >= 0.50,1
+EB2-055,Accepted OR concept >= 0.50,1
+EB2-057,Accepted OR concept >= 0.50,1
+EB2-058,Accepted OR concept >= 0.50,1
+EB2-059,Accepted OR concept >= 0.50,1
+EB2-061,Accepted OR concept >= 0.50,1
+EB2-064,Accepted OR concept >= 0.50,1
+EB2-065,Accepted OR concept >= 0.50,0
+EB2-067,Accepted OR concept >= 0.50,0
+EB2-001,Concept coverage >= 0.60,1
+EB2-004,Concept coverage >= 0.60,1
+EB2-022,Concept coverage >= 0.60,0
+EB2-023,Concept coverage >= 0.60,1
+EB2-024,Concept coverage >= 0.60,1
+EB2-026,Concept coverage >= 0.60,1
+EB2-027,Concept coverage >= 0.60,0
+EB2-029,Concept coverage >= 0.60,1
+EB2-031,Concept coverage >= 0.60,0
+EB2-032,Concept coverage >= 0.60,0
+EB2-033,Concept coverage >= 0.60,0
+EB2-036,Concept coverage >= 0.60,0
+EB2-017,Concept coverage >= 0.60,1
+EB2-018,Concept coverage >= 0.60,1
+EB2-085,Concept coverage >= 0.60,0
+EB2-086,Concept coverage >= 0.60,1
+EB2-087,Concept coverage >= 0.60,0
+EB2-088,Concept coverage >= 0.60,0
+EB2-089,Concept coverage >= 0.60,0
+EB2-090,Concept coverage >= 0.60,0
+EB2-092,Concept coverage >= 0.60,0
+EB2-093,Concept coverage >= 0.60,0
+EB2-096,Concept coverage >= 0.60,0
+EB2-099,Concept coverage >= 0.60,0
+EB2-006,Concept coverage >= 0.60,1
+EB2-038,Concept coverage >= 0.60,0
+EB2-039,Concept coverage >= 0.60,0
+EB2-040,Concept coverage >= 0.60,1
+EB2-041,Concept coverage >= 0.60,1
+EB2-042,Concept coverage >= 0.60,0
+EB2-043,Concept coverage >= 0.60,0
+EB2-045,Concept coverage >= 0.60,0
+EB2-046,Concept coverage >= 0.60,0
+EB2-047,Concept coverage >= 0.60,0
+EB2-050,Concept coverage >= 0.60,0
+EB2-052,Concept coverage >= 0.60,0
+EB2-013,Concept coverage >= 0.60,1
+EB2-015,Concept coverage >= 0.60,1
+EB2-016,Concept coverage >= 0.60,1
+EB2-071,Concept coverage >= 0.60,1
+EB2-073,Concept coverage >= 0.60,0
+EB2-076,Concept coverage >= 0.60,0
+EB2-078,Concept coverage >= 0.60,1
+EB2-079,Concept coverage >= 0.60,0
+EB2-080,Concept coverage >= 0.60,0
+EB2-081,Concept coverage >= 0.60,0
+EB2-083,Concept coverage >= 0.60,0
+EB2-084,Concept coverage >= 0.60,1
+EB2-009,Concept coverage >= 0.60,1
+EB2-011,Concept coverage >= 0.60,1
+EB2-053,Concept coverage >= 0.60,1
+EB2-054,Concept coverage >= 0.60,1
+EB2-055,Concept coverage >= 0.60,0
+EB2-057,Concept coverage >= 0.60,1
+EB2-058,Concept coverage >= 0.60,1
+EB2-059,Concept coverage >= 0.60,0
+EB2-061,Concept coverage >= 0.60,1
+EB2-064,Concept coverage >= 0.60,1
+EB2-065,Concept coverage >= 0.60,0
+EB2-067,Concept coverage >= 0.60,0
+EB2-001,Accepted OR concept >= 0.60,1
+EB2-004,Accepted OR concept >= 0.60,1
+EB2-022,Accepted OR concept >= 0.60,0
+EB2-023,Accepted OR concept >= 0.60,1
+EB2-024,Accepted OR concept >= 0.60,1
+EB2-026,Accepted OR concept >= 0.60,1
+EB2-027,Accepted OR concept >= 0.60,0
+EB2-029,Accepted OR concept >= 0.60,1
+EB2-031,Accepted OR concept >= 0.60,0
+EB2-032,Accepted OR concept >= 0.60,1
+EB2-033,Accepted OR concept >= 0.60,0
+EB2-036,Accepted OR concept >= 0.60,1
+EB2-017,Accepted OR concept >= 0.60,1
+EB2-018,Accepted OR concept >= 0.60,1
+EB2-085,Accepted OR concept >= 0.60,1
+EB2-086,Accepted OR concept >= 0.60,1
+EB2-087,Accepted OR concept >= 0.60,1
+EB2-088,Accepted OR concept >= 0.60,0
+EB2-089,Accepted OR concept >= 0.60,0
+EB2-090,Accepted OR concept >= 0.60,0
+EB2-092,Accepted OR concept >= 0.60,1
+EB2-093,Accepted OR concept >= 0.60,1
+EB2-096,Accepted OR concept >= 0.60,0
+EB2-099,Accepted OR concept >= 0.60,1
+EB2-006,Accepted OR concept >= 0.60,1
+EB2-038,Accepted OR concept >= 0.60,1
+EB2-039,Accepted OR concept >= 0.60,1
+EB2-040,Accepted OR concept >= 0.60,1
+EB2-041,Accepted OR concept >= 0.60,1
+EB2-042,Accepted OR concept >= 0.60,0
+EB2-043,Accepted OR concept >= 0.60,1
+EB2-045,Accepted OR concept >= 0.60,0
+EB2-046,Accepted OR concept >= 0.60,0
+EB2-047,Accepted OR concept >= 0.60,0
+EB2-050,Accepted OR concept >= 0.60,0
+EB2-052,Accepted OR concept >= 0.60,0
+EB2-013,Accepted OR concept >= 0.60,1
+EB2-015,Accepted OR concept >= 0.60,1
+EB2-016,Accepted OR concept >= 0.60,1
+EB2-071,Accepted OR concept >= 0.60,1
+EB2-073,Accepted OR concept >= 0.60,1
+EB2-076,Accepted OR concept >= 0.60,1
+EB2-078,Accepted OR concept >= 0.60,1
+EB2-079,Accepted OR concept >= 0.60,1
+EB2-080,Accepted OR concept >= 0.60,1
+EB2-081,Accepted OR concept >= 0.60,0
+EB2-083,Accepted OR concept >= 0.60,0
+EB2-084,Accepted OR concept >= 0.60,1
+EB2-009,Accepted OR concept >= 0.60,1
+EB2-011,Accepted OR concept >= 0.60,1
+EB2-053,Accepted OR concept >= 0.60,1
+EB2-054,Accepted OR concept >= 0.60,1
+EB2-055,Accepted OR concept >= 0.60,1
+EB2-057,Accepted OR concept >= 0.60,1
+EB2-058,Accepted OR concept >= 0.60,1
+EB2-059,Accepted OR concept >= 0.60,1
+EB2-061,Accepted OR concept >= 0.60,1
+EB2-064,Accepted OR concept >= 0.60,1
+EB2-065,Accepted OR concept >= 0.60,0
+EB2-067,Accepted OR concept >= 0.60,0
+EB2-001,Concept coverage >= 0.75,1
+EB2-004,Concept coverage >= 0.75,1
+EB2-022,Concept coverage >= 0.75,0
+EB2-023,Concept coverage >= 0.75,1
+EB2-024,Concept coverage >= 0.75,1
+EB2-026,Concept coverage >= 0.75,1
+EB2-027,Concept coverage >= 0.75,0
+EB2-029,Concept coverage >= 0.75,1
+EB2-031,Concept coverage >= 0.75,0
+EB2-032,Concept coverage >= 0.75,0
+EB2-033,Concept coverage >= 0.75,0
+EB2-036,Concept coverage >= 0.75,0
+EB2-017,Concept coverage >= 0.75,1
+EB2-018,Concept coverage >= 0.75,1
+EB2-085,Concept coverage >= 0.75,0
+EB2-086,Concept coverage >= 0.75,0
+EB2-087,Concept coverage >= 0.75,0
+EB2-088,Concept coverage >= 0.75,0
+EB2-089,Concept coverage >= 0.75,0
+EB2-090,Concept coverage >= 0.75,0
+EB2-092,Concept coverage >= 0.75,0
+EB2-093,Concept coverage >= 0.75,0
+EB2-096,Concept coverage >= 0.75,0
+EB2-099,Concept coverage >= 0.75,0
+EB2-006,Concept coverage >= 0.75,1
+EB2-038,Concept coverage >= 0.75,0
+EB2-039,Concept coverage >= 0.75,0
+EB2-040,Concept coverage >= 0.75,0
+EB2-041,Concept coverage >= 0.75,1
+EB2-042,Concept coverage >= 0.75,0
+EB2-043,Concept coverage >= 0.75,0
+EB2-045,Concept coverage >= 0.75,0
+EB2-046,Concept coverage >= 0.75,0
+EB2-047,Concept coverage >= 0.75,0
+EB2-050,Concept coverage >= 0.75,0
+EB2-052,Concept coverage >= 0.75,0
+EB2-013,Concept coverage >= 0.75,1
+EB2-015,Concept coverage >= 0.75,1
+EB2-016,Concept coverage >= 0.75,1
+EB2-071,Concept coverage >= 0.75,0
+EB2-073,Concept coverage >= 0.75,0
+EB2-076,Concept coverage >= 0.75,0
+EB2-078,Concept coverage >= 0.75,1
+EB2-079,Concept coverage >= 0.75,0
+EB2-080,Concept coverage >= 0.75,0
+EB2-081,Concept coverage >= 0.75,0
+EB2-083,Concept coverage >= 0.75,0
+EB2-084,Concept coverage >= 0.75,0
+EB2-009,Concept coverage >= 0.75,1
+EB2-011,Concept coverage >= 0.75,1
+EB2-053,Concept coverage >= 0.75,1
+EB2-054,Concept coverage >= 0.75,1
+EB2-055,Concept coverage >= 0.75,0
+EB2-057,Concept coverage >= 0.75,1
+EB2-058,Concept coverage >= 0.75,0
+EB2-059,Concept coverage >= 0.75,0
+EB2-061,Concept coverage >= 0.75,1
+EB2-064,Concept coverage >= 0.75,1
+EB2-065,Concept coverage >= 0.75,0
+EB2-067,Concept coverage >= 0.75,0
+EB2-001,Accepted OR concept >= 0.75,1
+EB2-004,Accepted OR concept >= 0.75,1
+EB2-022,Accepted OR concept >= 0.75,0
+EB2-023,Accepted OR concept >= 0.75,1
+EB2-024,Accepted OR concept >= 0.75,1
+EB2-026,Accepted OR concept >= 0.75,1
+EB2-027,Accepted OR concept >= 0.75,0
+EB2-029,Accepted OR concept >= 0.75,1
+EB2-031,Accepted OR concept >= 0.75,0
+EB2-032,Accepted OR concept >= 0.75,1
+EB2-033,Accepted OR concept >= 0.75,0
+EB2-036,Accepted OR concept >= 0.75,1
+EB2-017,Accepted OR concept >= 0.75,1
+EB2-018,Accepted OR concept >= 0.75,1
+EB2-085,Accepted OR concept >= 0.75,1
+EB2-086,Accepted OR concept >= 0.75,1
+EB2-087,Accepted OR concept >= 0.75,1
+EB2-088,Accepted OR concept >= 0.75,0
+EB2-089,Accepted OR concept >= 0.75,0
+EB2-090,Accepted OR concept >= 0.75,0
+EB2-092,Accepted OR concept >= 0.75,1
+EB2-093,Accepted OR concept >= 0.75,1
+EB2-096,Accepted OR concept >= 0.75,0
+EB2-099,Accepted OR concept >= 0.75,1
+EB2-006,Accepted OR concept >= 0.75,1
+EB2-038,Accepted OR concept >= 0.75,1
+EB2-039,Accepted OR concept >= 0.75,1
+EB2-040,Accepted OR concept >= 0.75,1
+EB2-041,Accepted OR concept >= 0.75,1
+EB2-042,Accepted OR concept >= 0.75,0
+EB2-043,Accepted OR concept >= 0.75,1
+EB2-045,Accepted OR concept >= 0.75,0
+EB2-046,Accepted OR concept >= 0.75,0
+EB2-047,Accepted OR concept >= 0.75,0
+EB2-050,Accepted OR concept >= 0.75,0
+EB2-052,Accepted OR concept >= 0.75,0
+EB2-013,Accepted OR concept >= 0.75,1
+EB2-015,Accepted OR concept >= 0.75,1
+EB2-016,Accepted OR concept >= 0.75,1
+EB2-071,Accepted OR concept >= 0.75,1
+EB2-073,Accepted OR concept >= 0.75,1
+EB2-076,Accepted OR concept >= 0.75,1
+EB2-078,Accepted OR concept >= 0.75,1
+EB2-079,Accepted OR concept >= 0.75,1
+EB2-080,Accepted OR concept >= 0.75,1
+EB2-081,Accepted OR concept >= 0.75,0
+EB2-083,Accepted OR concept >= 0.75,0
+EB2-084,Accepted OR concept >= 0.75,0
+EB2-009,Accepted OR concept >= 0.75,1
+EB2-011,Accepted OR concept >= 0.75,1
+EB2-053,Accepted OR concept >= 0.75,1
+EB2-054,Accepted OR concept >= 0.75,1
+EB2-055,Accepted OR concept >= 0.75,1
+EB2-057,Accepted OR concept >= 0.75,1
+EB2-058,Accepted OR concept >= 0.75,1
+EB2-059,Accepted OR concept >= 0.75,1
+EB2-061,Accepted OR concept >= 0.75,1
+EB2-064,Accepted OR concept >= 0.75,1
+EB2-065,Accepted OR concept >= 0.75,0
+EB2-067,Accepted OR concept >= 0.75,0

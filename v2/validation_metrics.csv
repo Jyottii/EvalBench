@@ -1,0 +1,2 @@
+evaluator,split,accuracy,precision,recall,f1,TP,TN,FP,FN
+Accepted OR concept coverage >= 0.60,validation,1.0,1.0,1.0,1.0,15,5,0,0
