@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+*.key
+secrets.json
+
+# Model weights and caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
+huggingface/
+models/
+
+# Temporary files
+*.log
+.DS_Store

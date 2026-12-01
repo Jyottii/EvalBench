@@ -1,0 +1,6 @@
+Evaluator,Accuracy (%),Precision (%),Recall (%),F1 Score (%)
+Strict Exact Match,10.0,0.0,0.0,0.0
+Normalized Answer Match,80.0,100.0,77.78,87.5
+Flexible Evaluator V2,100.0,100.0,100.0,100.0
+Semantic Similarity,20.0,100.0,11.11,20.0
+Strict Rule-Based V3,100.0,100.0,100.0,100.0

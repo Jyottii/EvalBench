@@ -1,0 +1,6 @@
+Evaluator,Correct Decisions,Total Responses,Accuracy (%),Wilson 95% CI Lower (%),Wilson 95% CI Upper (%)
+Strict Exact Match,2,20,10.0,2.79,30.1
+Normalized Answer Match,16,20,80.0,58.4,91.93
+Flexible Evaluator V2,20,20,100.0,83.89,100.0
+Semantic Similarity,4,20,20.0,8.07,41.6
+Strict Rule-Based V3,20,20,100.0,83.89,100.0

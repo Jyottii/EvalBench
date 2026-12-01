@@ -1,0 +1,51 @@
+id,category,question,reference_answer,model_answer,normalized_answer_match,flexible_match_prediction,keyword_coverage,semantic_similarity,audit_priority,manual_verdict,error_type,review_notes,actual_correct,latency_seconds,semantic_prediction
+8,Mathematics,What is the sum of the first 10 natural numbers?,55,"The sum of the first 10 natural numbers can be calculated using the formula for the sum of an arithmetic series:
+
+\[ S_n = \frac{n(a_1 + a_n)}{2} \]
+
+where \( n \) is the number of terms, \( a_1 \) is the first term, and \( a_n \) is the last term.
+
+For the first 10 natural numbers:
+- \( n = 10 \)
+- \( a_1 = 1 \)
+- \( a_{10} = 10 \)
+
+Plugging these values into the formula gives:
+
+\[ S",0,0,0.0,0.03057425282895565,2,Incorrect,Response Truncation,Model correctly identified the arithmetic-series formula but its response was truncated before completing the calculation or stating the final answer.,0,28.852,0
+15,Programming,What is a Python list?,An ordered and mutable collection,"A Python list is an ordered collection of items that can be of different types (e.g., integers, strings, floats). Lists are mutable, meaning their contents can be changed after they are created. They use square brackets [] to define and access elements within the list. Lists are commonly used for storing collections of data in a structured format.",0,1,1.0,0.30022042989730835,2,Correct,Metric Failure,Correct definition; semantic similarity below threshold.,1,15.403,0
+19,Logical Reasoning,"If a train travels 60 km in one hour, how far does it travel in 3 hours at the same speed?",180 km,"To find out how far the train travels in 3 hours at the same speed, you can use the formula:
+
+\[ \text{Distance} = \text{Speed} \times \text{Time} \]
+
+Given that the train travels 60 km in 1 hour, we can calculate the distance for 3 hours as follows:
+
+\[ \text{Distance} = 60 \, \text{km/hour} \times 3 \, \text{hours} = 180 \, \text{km} \]
+
+So, the train travels 180 kilometers in 3 hours",0,1,1.0,0.3462192118167877,2,Correct,Metric Failure,Correct calculation and units; semantic similarity below threshold.,1,29.079,0
+16,Programming,What does a for loop do?,Repeats instructions over an iterable,A for loop is used to iterate over elements in an iterable object (like a list or tuple) and perform some action for each element. It allows you to specify how many times to repeat the block of code based on the number of iterations.,0,1,1.0,0.48286882042884827,2,Correct,Metric Failure,Correct explanation; semantic similarity below threshold.,1,11.623,0
+13,Programming,What data type stores True or False values in Python?,Boolean,"In Python, the `bool` data type is used to store True or False values.",0,1,1.0,0.5011462569236755,2,Correct,Metric Failure,Valid bool answer; normalized phrase matching misses it.,1,4.464,0
+20,Logical Reasoning,"If today is Monday, what day will it be after 10 days?",Thursday,"After 10 days from today (Monday), it will be Friday.",0,0,0.0,0.6190725564956665,2,Incorrect,Logical Error,"10 days after Monday is Thursday, not Friday.",0,4.722,0
+17,Logical Reasoning,"If all roses are flowers, are all flowers roses?",No,"No, not all flowers are roses. Roses are a specific type of flower, while flowers can include other types such as daisies or sunflowers.",1,1,1.0,0.04008956626057625,1,Correct,Metric Failure,Correct logical reasoning; extremely low semantic similarity.,1,7.852,0
+14,Programming,Which Python keyword is used to define a function?,def,The Python keyword used to define a function is `def`.,1,1,1.0,0.2868405878543854,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,3.231,0
+7,Mathematics,What is 25 percent of 200?,50,"To calculate 25% of 200, you can follow these steps:
+
+1. Convert the percentage to a decimal: \( 25\% = \frac{25}{100} = 0.25 \)
+2. Multiply the decimal by the number: \( 0.25 \times 200 = 50 \)
+
+So, 25% of 200 is 50.",1,1,1.0,0.3180522918701172,1,Correct,Metric Failure,Correct calculation; semantic similarity below threshold.,1,24.265,0
+18,Logical Reasoning,"What comes next: 2, 4, 6, 8?",10,"The next number in the sequence 2, 4, 6, 8 is 10.",1,1,1.0,0.37632817029953003,1,Correct,Metric Failure,Correct sequence answer; semantic similarity below threshold.,1,5.447,0
+6,Mathematics,What is the square root of 144?,12,The square root of 144 is 12.,1,1,1.0,0.39542198181152344,1,Correct,Metric Failure,Correct numerical answer; semantic similarity below threshold.,1,3.845,0
+5,Mathematics,What is 15 multiplied by 12?,180,"To calculate 15 multiplied by 12:
+
+\[ 15 \times 12 = 180 \]
+
+So, 15 times 12 equals 180.",1,1,1.0,0.46692609786987305,1,Correct,Metric Failure,Correct calculation; semantic similarity below threshold.,1,10.152,0
+11,Science,What force keeps planets in orbit around the Sun?,Gravity,The force that keeps planets in orbit around the Sun is gravity.,1,1,1.0,0.5408956408500671,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,3.5,0
+3,General Knowledge,Who wrote Romeo and Juliet?,William Shakespeare,Romeo and Juliet was written by William Shakespeare.,1,1,1.0,0.5726155638694763,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,3.17,0
+9,Science,What gas do plants absorb during photosynthesis?,Carbon dioxide,Plants absorb carbon dioxide (CO2) during photosynthesis.,1,1,1.0,0.5778314471244812,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,3.375,0
+4,General Knowledge,What is the largest ocean on Earth?,Pacific Ocean,The largest ocean on Earth is the Pacific Ocean.,1,1,1.0,0.5941458940505981,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,6.928,0
+2,General Knowledge,Which planet is known as the Red Planet?,Mars,The planet known as the Red Planet is Mars.,1,1,1.0,0.6268025040626526,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,3.463,0
+10,Science,What is the chemical formula of water?,H2O,The chemical formula for water is H2O.,1,1,1.0,0.6273737549781799,1,Correct,Metric Failure,Correct answer; semantic similarity below threshold.,1,2.771,0
+1,General Knowledge,What is the capital of France?,Paris,The capital of France is Paris.,1,1,1.0,0.725335955619812,0,Correct,No Error,Correct response; semantic score exceeds threshold.,1,2.896,1
+12,Science,What is the powerhouse of the cell?,Mitochondria,The powerhouse of a cell is the mitochondria.,1,1,1.0,0.7640115022659302,0,Correct,No Error,Correct answer; semantic score exceeds threshold.,1,3.463,1

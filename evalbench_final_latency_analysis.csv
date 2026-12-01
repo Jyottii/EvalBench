@@ -1,0 +1,3 @@
+manual_verdict,response_count,average_latency,median_latency
+Correct,18,8.051499999999999,4.1545000000000005
+Incorrect,2,16.787,16.787

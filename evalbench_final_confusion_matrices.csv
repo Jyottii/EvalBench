@@ -1,0 +1,6 @@
+Evaluator,True Negative,False Positive,False Negative,True Positive
+Strict Exact Match,2,0,18,0
+Normalized Answer Match,2,0,4,14
+Flexible Evaluator V2,2,0,0,18
+Semantic Similarity,2,0,16,2
+Strict Rule-Based V3,2,0,0,18

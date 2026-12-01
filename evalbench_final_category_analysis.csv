@@ -1,0 +1,6 @@
+category,reviewed_count,actual_correctness,semantic_pass_rate,avg_similarity,avg_latency
+General Knowledge,4,100.0,25.0,0.6297249794006348,4.11425
+Logical Reasoning,4,75.0,0.0,0.3454273762181401,11.775
+Mathematics,4,75.0,0.0,0.30274365609511733,16.7785
+Programming,4,100.0,0.0,0.3927690237760544,8.680250000000001
+Science,4,100.0,25.0,0.6275280863046646,3.27725

@@ -1,0 +1,21 @@
+id,category,difficulty,question,reference_answer,expected_keywords
+1,General Knowledge,easy,What is the capital of France?,Paris,Paris
+2,General Knowledge,easy,Which planet is known as the Red Planet?,Mars,Mars
+3,General Knowledge,medium,Who wrote Romeo and Juliet?,William Shakespeare,Shakespeare
+4,General Knowledge,medium,What is the largest ocean on Earth?,Pacific Ocean,Pacific
+5,Mathematics,easy,What is 15 multiplied by 12?,180,180
+6,Mathematics,easy,What is the square root of 144?,12,12
+7,Mathematics,medium,What is 25 percent of 200?,50,50
+8,Mathematics,medium,What is the sum of the first 10 natural numbers?,55,55
+9,Science,easy,What gas do plants absorb during photosynthesis?,Carbon dioxide,carbon dioxide
+10,Science,easy,What is the chemical formula of water?,H2O,H2O
+11,Science,medium,What force keeps planets in orbit around the Sun?,Gravity,gravity
+12,Science,medium,What is the powerhouse of the cell?,Mitochondria,mitochondria
+13,Programming,easy,What data type stores True or False values in Python?,Boolean,bool
+14,Programming,easy,Which Python keyword is used to define a function?,def,def
+15,Programming,medium,What is a Python list?,An ordered and mutable collection,ordered|mutable
+16,Programming,medium,What does a for loop do?,Repeats instructions over an iterable,repeat|iterable
+17,Logical Reasoning,easy,"If all roses are flowers, are all flowers roses?",No,no
+18,Logical Reasoning,easy,"What comes next: 2, 4, 6, 8?",10,10
+19,Logical Reasoning,medium,"If a train travels 60 km in one hour, how far does it travel in 3 hours at the same speed?",180 km,180
+20,Logical Reasoning,medium,"If today is Monday, what day will it be after 10 days?",Thursday,Thursday
